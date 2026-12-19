@@ -44,7 +44,7 @@ Without a key, the app uses simple offline rules and says so at the top. The tes
 | `python -m scripts.run_arena` | Runs all 135 emails and writes `arena/answers.json` and `arena/triage.csv` (about 12 minutes) |
 | `python -m scripts.make_training_data --count 10` | Writes training emails with an Adaption model (uses credits) |
 
-## What shipped
+## What we shipped
 
 Built during the 36-hour hackathon:
 
@@ -54,7 +54,6 @@ Built during the 36-hour hackathon:
 - A pretend Gmail server, so the whole flow runs without a real mailbox
 - 135 labelled test emails, a scoring script, and offline tests for the pipeline and the app
 
-Not finished: connecting a real Gmail account, and a custom-trained model. `scripts/make_training_data.py` is the start of that second one, and no custom model is used.
 
 | Folder or file | What it holds |
 |---|---|
@@ -158,28 +157,6 @@ This is the most realistic guide to how the app handles new mail. All four scams
 - A genuine-looking offer that asked for ID and bank details was blocked as a scam.
 - A no-obligation gift was queued for an automatic reply that asked for a budget.
 - Replies often don't raise the unusual term in the offer, such as payment in crypto.
-
-## The pretend Gmail
-
-`scripts/fake_gmail.py` copies the Gmail API calls we use (list, get, modify, send) on your own computer. "Sent" replies stay in memory, and the mail client refuses any address that isn't local. No real mailbox is ever used.
-
-## My part and the app's AI
-
-| Who | Part |
-|---|---|
-| **Me** | Chose the problem and directed the build. Approved the plan and its limits before any code was written |
-| | Set the main rule: the AI replies alone only when risk is very low, and asks a person when a deal is unclear or large |
-| | Decided the app would run on Adaption's models and would not use a personal Gmail account |
-| | Supplied the 12 reference emails and the 20 later test emails, with their expected results |
-| | Set the design direction for the website, with mock-ups |
-| | Tested the app by hand and sent back what was wrong (see below) |
-| **Adaption models** (in the app) | `qwen4-35b-a3b` reads each email. `gemma-4-31b-it` writes each reply |
-
-Three changes came from my own testing:
-
-- A request to host a seminar scored 0 risk. Work that isn't normal content now raises the risk and waits for a person.
-- An email from an address that doesn't exist was accepted. The app now checks the sender's address.
-- A clear scam scored only 60. Every warning sign now adds to the score, so scams with several signs reach the 80s and 90s.
 
 ## Choices and trade-offs
 
