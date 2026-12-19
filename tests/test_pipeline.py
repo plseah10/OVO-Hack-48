@@ -354,13 +354,51 @@ def test_address_check():
     assert set(asked) == {"real.com"}  # only the domain is looked up
 
 
-@pytest.mark.parametrize("address,action", [("missing", "review"), ("unknown", "strong")])
-def test_unconfirmed_address_is_never_answered_automatically(address, action):
+@pytest.mark.parametrize("address,auth", [("missing", "pass"), ("unknown", "fail"), ("unknown", "missing")])
+def test_bad_or_unchecked_address_is_never_answered_automatically(address, auth):
     e = received(BY["s01"])
-    e.address = address
+    e.address, e.auth = address, auth
     relaxed = {**C, "auto_reply_max_risk": 99}  # even if the risk limit is raised
     r = process(e, relaxed, "rules", extraction=BY["s01"]["gold"])
-    assert r.decision.action == action and r.route.to == "person" and any("address" in x for x in r.route.reasons)
+    assert r.decision.action == "review" and r.route.to == "person" and any("address" in x for x in r.route.reasons)
+
+
+@pytest.mark.parametrize("sender", ["Nadia <nadia@gmail.com>", "Nadia <nadia@pebble.com>"])
+def test_valid_real_address_gets_an_instant_reply(sender):
+    e = received(BY["s01"])
+    e.sender, e.address = sender, "unknown"
+    r = process(e, C, "rules", extraction=BY["s01"]["gold"])
+    assert (r.risk.score, r.triage.risk, r.decision.action, r.route.to) == (0, "low", "strong", "auto")
+    assert r.draft
+
+
+@pytest.mark.parametrize("id", ["s09", "s10", "a08"])
+def test_valid_gmail_still_waits_when_the_terms_need_a_person(id):
+    e = received(BY[id])
+    e.sender, e.address = "Nadia <nadia@gmail.com>", "unknown"
+    assert process(e, C, "rules", extraction=BY[id]["gold"]).route.to == "person"
+
+
+@pytest.mark.parametrize(
+    "body,auth,score",
+    [
+        ("Please pay a refundable deposit first.", "pass", 85),
+        ("Message me on WhatsApp to agree terms.", "pass", 45),
+        ("We'd like one reel for $1,300.", "fail", 60),
+        ("We'd like one reel for $1,300.", "missing", 40),
+    ],
+)
+def test_gmail_still_adds_to_other_warning_signs(body, auth, score):
+    e = mail(body, "Nadia <nadia@gmail.com>")
+    e.auth, e.address = auth, "unknown"
+    assert check(e, C).score == score
+
+
+def test_gmail_scam_is_still_high_risk():
+    e = mail("Please help us move some funds.", "Nadia <nadia@gmail.com>")
+    e.address = "unknown"
+    r = process(e, C, "rules", extraction=Extraction(category="scam"))
+    assert (r.decision.action, r.triage.risk, r.route.to) == ("scam", "high", "none")
 
 
 def test_inbox_spots_an_address_that_does_not_exist(desk):
@@ -497,7 +535,7 @@ def test_more_warning_signs_score_higher():
     one = score("Kim <kim@acme.example>", "Please help us move some funds.", "exists")
     many = score("NUS@e.ntu.example", AWARD, "unknown")
     assert one.score == 65 and 75 <= many.score <= 90, (one, many)
-    assert len(many.reasons) == 4
+    assert len(many.reasons) == 3  # an unconfirmed address that passes the identity check isn't a sign by itself
 
 
 @pytest.mark.parametrize(

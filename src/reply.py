@@ -259,7 +259,7 @@ def route(
         why.append("It asks for access, private details or money")
     if e.address == "missing":
         why.append("The sender's address does not exist, so a reply would not arrive")
-    if e.address == "unknown":
+    if e.address == "unknown" and e.auth != "pass":  # the identity check is enough for a real address
         why.append("The sender's address could not be confirmed")
     if r.score > limit:
         why.append(f"Risk {r.score} is above the limit of {limit}")

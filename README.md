@@ -4,7 +4,7 @@ An AI teammate for content creators. It reads brand emails, blocks scams, pulls 
 
 Built for OVO Hack 48. All emails, people and brands are made up.
 
-**Contents:** [Run it](#run-it) · [What shipped](#what-shipped) · [How it works](#how-it-works) · [My part and the app's AI](#my-part-and-the-apps-ai) · [Choices and trade-offs](#choices-and-trade-offs) · [Results](#results) · [Known issues](#known-issues)
+**Contents:** [Run it](#run-it) · [What shipped](#what-shipped) · [How it works](#how-it-works) · [Choices and trade-offs](#choices-and-trade-offs) · [Results](#results) · [Known issues](#known-issues)
 
 ## Run it
 
@@ -31,18 +31,6 @@ $env:ADAPTION_API_KEY = "your key"
 ```
 
 Without a key, the app uses simple offline rules and says so at the top. The tests need no key. On a Mac or Linux, use `.venv/bin/python` in place of `.venv\Scripts\python`, and `export ADAPTION_API_KEY="your key"`.
-
-| Command | What it does |
-|---|---|
-| `python -m scripts.evaluate` | Scores the AI on the 60 original test emails |
-| `python -m scripts.evaluate --set hard` | Scores it on 30 harder emails |
-| `python -m scripts.evaluate --set trap` | Scores it on 15 emails built to trick it |
-| `python -m scripts.evaluate --set benchmark` | Scores it on the 12 reference emails |
-| `python -m scripts.evaluate --set variant` | Scores it on 18 new variations of them |
-| `python -m scripts.evaluate --mode rules` | Scores the offline baseline |
-| `python -m scripts.fake_gmail`, then `python -m scripts.simulate` in a second terminal | Plays emails through in the terminal, without the app |
-| `python -m scripts.run_arena` | Runs all 135 emails and writes `arena/answers.json` and `arena/triage.csv` (about 12 minutes) |
-| `python -m scripts.make_training_data --count 10` | Writes training emails with an Adaption model (uses credits) |
 
 ## What we shipped
 
@@ -75,7 +63,7 @@ Adaption models handle only Understand and Draft. Everything else is plain code 
 - The writing model never sees the email, only the verified details.
 - The reading model also raises warning flags, such as unusual payment or open-ended usage. Flags never loosen the checks on a reply.
 - The risk score covers fraud signs and unusual requests, such as hosting a seminar. Unusual requests can raise it to 59 at most, because 60 means a scam.
-- The sender's address is checked, and only a confirmed one can get an automatic reply (see below).
+- The sender's address is checked. One that doesn't exist, or a real one that fails the sender identity check, never gets an automatic reply (see below).
 - Plain code decides what can be sent, and every automatic reply can be cancelled for 30 seconds.
 - Requests are paced at 22 a minute, because Adaption refused them at about 25.
 
@@ -85,9 +73,9 @@ Adaption models handle only Understand and Draft. Everything else is plain code 
 |---|---|---|
 | Exists | A made-up address that has a mailbox in the pretend Gmail | Normal rules apply |
 | Does not exist | A made-up address with no mailbox, a badly written address, or a real domain that can't receive mail | Risk +35, waits for a person |
-| Not confirmed | A real domain that accepts mail | Risk +15, waits for a person |
+| Not confirmed | A real domain that accepts mail, Gmail included | No added risk if it passes the sender identity check and has no other strong warning sign. Otherwise risk +15. Can get an automatic reply only if it passes the identity check and every other rule |
 
-For real domains the app looks up the domain in DNS, and never sends the full address anywhere. This can't prove that one mailbox exists: mail servers often hide that. So a real address never gets an automatic reply in this version.
+For real domains the app looks up the domain in DNS, and never sends the full address anywhere. This can't prove that one mailbox exists: mail servers often hide that. So for real addresses the app relies on the sender identity check, which shows that the email came through that domain, not that the sender works for the brand.
 
 ## Category, risk and priority
 

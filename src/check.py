@@ -87,8 +87,6 @@ def check(e: Email, creator: dict) -> Risk:
         hits.append((15, "No sender identity check available"))
     if e.address == "missing":
         hits.append((35, "The sender's address does not exist"))
-    elif e.address == "unknown":
-        hits.append((15, "The sender's address could not be confirmed"))
     if r and r != d:
         hits.append((25, "Replies go to a different domain"))
     if says(r"\b(bit\.ly|tinyurl\.com|t\.me|wa\.me|telegram|whatsapp)\b"):
@@ -98,8 +96,12 @@ def check(e: Email, creator: dict) -> Risk:
         hurry = True
     if hurry and any(p >= 20 for p, _ in hits):  # honest brands have deadlines too, so hurry alone is no warning sign
         hits.append((10, "Pressures you to hurry"))
-    if d in FREE:
-        hits.append((10, "Uses a free email address"))
+    # A real address that passes the identity check is fine by itself, Gmail included. It only adds to other warning signs.
+    if e.auth != "pass" or any(p >= 20 for p, _ in hits):
+        if e.address == "unknown":
+            hits.append((15, "The sender's address could not be confirmed"))
+        if d in FREE:
+            hits.append((10, "Uses a free email address"))
     return Risk(score=min(100, sum(p for p, _ in hits)), reasons=[t for _, t in hits])
 
 
