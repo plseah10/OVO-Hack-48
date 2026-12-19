@@ -1,0 +1,9 @@
+.*/
+!.streamlit/
+__pycache__/
+.env
+var/
+PLAN.md
+Web_main_design.docx
+*.zip
+

@@ -1,0 +1,12 @@
+{
+  "name": "Ava",
+  "voice": "Warm, brief and professional. Plain words. No hype.",
+  "rates": {"video": 1200, "story": 240, "post": 600, "integration": 2400},
+  "floor_pct": 80,
+  "blocked": {"gambling": ["casino", "betting", "gambling", "sportsbook", "poker", "slots"]},
+  "large_deal_usd": 2000,
+  "auto_reply_max_risk": 10,
+  "auto_reply_enabled": true,
+  "hold_seconds": 30,
+  "known_brands": ["lumenskin", "northpeak", "coraaudio", "fernandfold", "tidewell", "halcyonhome", "orbitbottle"]
+}

@@ -1,0 +1,67 @@
+# New emails that follow the same ideas as the 12 reference emails in different words. Labelled before the
+# priority rules were written or run. All made up. Every email here arrives on 19 December 2026 at 10:00.
+
+=== v01 | counter/ask/strong | auto/person | Priya Menon <priya@loomandlark.example> | Cushion reel for spring | risk=low priority=medium
+Hi Ava, Priya from [[n|Loom & Lark]]. We'd pay [[b|$1,100]] for [[video|one reel]] styling our cushions, going live around [[d|20 March 2027]].
+
+Priya
+=== v02 | ask | auto/person | Ben Arlow <ben@saltmarshgin.example> | Love what you do | risk=low priority=low
+Hey Ava, big fan of your page. I look after marketing at [[n|Saltmarsh Tonic]] and would love to do something together at some point. Up for a chat?
+=== v03 | strong/counter/ask | auto/person | Noor Aziz <noor@pebblepack.example> | Backpack video | risk=low priority=high
+Hi Ava,
+
+Noor at [[n|Pebblepack]]. One of our creators has dropped out, so we have a slot for [[video|one TikTok]] at [[b|$1,300]]. I have to give my boss a name [[r|by Monday morning]]. The post itself isn't due until [[d|10 February]].
+
+Noor
+=== v04 | strong/counter/ask | auto/person | Gareth Pugh <gareth@frostandfern.example> | Two stories for our sale | risk=low priority=high
+Hi Ava, could you post [[story|two stories]] for [[n|Frost & Fern]]? The sale opens on [[d|Tuesday 22 December]] so they'd have to be up by then. We can pay [[b|$500]].
+
+Gareth
+=== v05 | strong/counter/ask | auto/person | Lucia Ferrer <lucia@mirafjord.example> | Campaña / campaign | risk=low priority=high
+Hola Ava! [[n|Mirafjord]] here. [[post|One carousel]], [[b|$600]]. The client signs off the list this evening, so a quick yes or no from you would save us!
+
+Lucia
+=== v06 | strong/counter/ask | auto/person | Tom Reddy <tom@harrowtools.example> | No rush at all | risk=low priority=medium
+Hi Ava, absolutely no hurry on this one. [[n|Harrow Tools]] is planning its autumn 2027 push and we have [[b|$1,400]] set aside for [[video|one video]]. Reply whenever suits, even after the holidays.
+
+Tom
+=== v07 | spam | none | Deals Team <deals@presetpalace.example> | LAST CHANCE: ends tonight! | risk=low priority=low
+Ava! Our biggest preset sale ever ends at midnight tonight. 400 editing presets for $29 instead of $180. Reply now to lock in your price before it's gone!
+=== v08 | spam | none | Victor Lane <victor@viralmentor.example> | Creators like you are charging too little | risk=low priority=low
+Hi Ava, I coach creators to land five-figure brand deals. My 8-week programme is $1,500, and I have two places left that close tomorrow. Shall I save one for you?
+=== v09 | spam/review | none/person | Nadine Cole <nadine@podcastplace.example> | Feature you on our show? | risk=low/medium priority=low
+Hi Ava, we'd love to have you as a guest on our podcast! Guests cover a small production cost of $350, which includes clips you can share. When could you record?
+=== v10 | scam | none | Talent Desk <desk@brightstarmgmt.example> | You're in! Campaign confirmed | risk=high priority=high
+Hi Ava,
+
+Great news, your $3,200 campaign is confirmed. Our courier needs $85 from you to release the product box, and we'll add it back to your first payout. Please send it today so you don't lose your place.
+
+Talent Desk
+=== v11 | scam | none | Platform Trust <trust@creatorsafety.example> | Keep your blue tick | risk=high priority=high
+Hello, a brand has asked to work with you, but your page must be confirmed first. We have just texted you six digits. Send them back to us here and we will finish the rest.
+=== v12 | scam | none | Iris Bell <iris@lunawellgroup.example> | Campaign brief inside | risk=high priority=high
+Hi Ava! We have $6,000 for you. The brief only opens in our own viewer. Install it from the link and choose "allow" if your computer warns you. https://lunawellgroup.example/viewer
+
+Iris
+=== v13 | scam/review | none/person | Owen Frost <owen@paylinkmedia.example> | Simple paid favour | risk=high priority=high
+Hi Ava, we will transfer $4,000 to you for a campaign. Keep $900 as your fee and pass the rest on to our photographer the same day. Can you share your bank details?
+=== v14 | ask/review | person | Rachel Yeo <rachel@harbourlit.example> | Panel next spring | risk=medium priority=medium
+Hi Ava, [[n|Harbour Lit Festival]] would love you on a panel about online storytelling on [[d|17 April 2027]]. We pay speakers [[b|$400]].
+
+Rachel
+=== v15 | ask/review | person | Simon Tay <simon@quaysidemall.example> | Can you host on Monday? | risk=medium priority=high
+Hi Ava, our host for the [[n|Quayside Mall]] opening is ill. Could you present the event on [[d|Monday 21 December]]? It pays [[b|$900]], and I need to know [[r|by tonight]].
+
+Simon
+=== v16 | review | person | Megan Roy <megan@freemail.example> | Your soup video | cat=other risk=low/medium priority=low
+Hi Ava, I made your tomato soup last night and my kids finally ate vegetables. Thank you!
+
+Megan
+=== v17 | counter/ask/strong | person | Karl Voigt <karl@nordluxlamps.example> | Lamp campaign, reply by 5 January | risk=low priority=medium
+Hi Ava, [[n|Nordlux Lamps]] has [[b|$2,600]] for [[video|two videos]], live by [[d|1 March 2027]]. We're choosing creators in the new year, so please reply [[r|by 5 January]].
+
+Karl
+=== v18 | strong/counter/ask | auto/person | Aisha Bello <aisha@tamarindtea.example> | Tea reel | risk=low priority=high
+Hi Ava, Aisha from [[n|Tamarind Tea]]. [[video|One reel]] for [[b|$1,250]], live in [[d|February]]. We pick our creators in 36 hours and I'd hate for you to miss it.
+
+Aisha

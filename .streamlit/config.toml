@@ -1,0 +1,23 @@
+[server]
+address = "127.0.0.1"
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#0e7490"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#ecfbfe"
+textColor = "#06222e"
+borderColor = "#cdeaf1"
+font = "Figtree:https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap, sans-serif"
+baseRadius = "10px"
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+
+[theme.sidebar]
+backgroundColor = "#ecfbfe"
+secondaryBackgroundColor = "#ffffff"
+
+[client]
+toolbarMode = "viewer"

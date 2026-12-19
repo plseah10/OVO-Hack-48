@@ -1,0 +1,6679 @@
+[
+  {
+    "email_id": "s01",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Pebble & Pine",
+      "contact": "Nadia",
+      "campaign": null,
+      "platform": "Instagram",
+      "budget": "$1,300 flat",
+      "budget_usd": [
+        1300.0,
+        1300.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one Instagram reel",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "12 February",
+      "go_live_by": "2027-02-12T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": "we'd only repost it organically",
+      "exclusivity": "No exclusivity",
+      "payment_terms": null,
+      "missing": [
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Nadia,\n\nThank you for reaching out about Pebble & Pine. We are interested in the offer of $1,300 flat for one Instagram reel.\n\nCould you please send over a brief and a draft agreement for us to review? Also, what are the payment terms?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "s02",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Wren Stationery",
+      "contact": "theo",
+      "campaign": "new planner",
+      "platform": null,
+      "budget": "$1,100 total",
+      "budget_usd": [
+        1100.0,
+        1100.0
+      ],
+      "deliverables": [
+        {
+          "quote": "two feed posts",
+          "kind": "post",
+          "count": 2
+        }
+      ],
+      "deadline": "Feb 20",
+      "go_live_by": "2027-02-20T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Theo,\n\nThank you for reaching out about Wren Stationery and the new planner campaign. We are interested in the offer of $1,100 total for two feed posts.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, we have a few questions:\n\nWill you reuse the content in ads, and for how long? What are the payment terms? Do you need any exclusivity?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "s03",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "person",
+    "route_reasons": [
+      "$2,400 is a large deal"
+    ],
+    "deal": {
+      "brand": "Solenne",
+      "contact": "Imani",
+      "campaign": "spring serum",
+      "platform": null,
+      "budget": "$2,400",
+      "budget_usd": [
+        2400.0,
+        2400.0
+      ],
+      "deliverables": [
+        {
+          "quote": "1 reel",
+          "kind": "video",
+          "count": 1
+        },
+        {
+          "quote": "3 stories",
+          "kind": "story",
+          "count": 3
+        }
+      ],
+      "deadline": "3 March",
+      "go_live_by": "2027-03-03T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": "60 days of paid usage on the reel",
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Imani,\n\nThank you for reaching out about Solenne and the spring serum campaign. We are interested in the offer of $2,400 for one reel and three stories.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, what are the payment terms, and do you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "s04",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "person",
+    "route_reasons": [
+      "$3,500 is a large deal"
+    ],
+    "deal": {
+      "brand": "Harbor VPN",
+      "contact": "Greg",
+      "campaign": "Harbor VPN",
+      "platform": null,
+      "budget": "$3,500",
+      "budget_usd": [
+        3500.0,
+        3500.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one 60-second integration",
+          "kind": "integration",
+          "count": 1
+        }
+      ],
+      "deadline": "15 March",
+      "go_live_by": "2027-03-15T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": "net 30",
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Greg,\n\nThank you for reaching out about Harbor VPN. We are interested in the offer of $3,500 for one 60-second integration.\n\nCould you please send over a brief and a draft agreement for us to review?\n\nAdditionally, will you reuse the content in ads, and for how long? Do you need any exclusivity?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "s05",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "person",
+    "route_reasons": [
+      "$4,000 is a large deal"
+    ],
+    "deal": {
+      "brand": "Kettle Cove",
+      "contact": "Bea",
+      "campaign": null,
+      "platform": "TikTok",
+      "budget": "$4k",
+      "budget_usd": [
+        4000.0,
+        4000.0
+      ],
+      "deliverables": [
+        {
+          "quote": "three TikToks",
+          "kind": "video",
+          "count": 3
+        }
+      ],
+      "deadline": "March 5",
+      "go_live_by": "2027-03-05T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": "30 days of whitelisting",
+      "exclusivity": "No competitor exclusivity",
+      "payment_terms": null,
+      "missing": [
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Bea,\n\nThank you for reaching out about Kettle Cove. We are interested in the offer of $4k for three TikToks.\n\nCould you please send over a brief and a draft agreement for us to review? Also, what are the payment terms?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "s06",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Little Fjord",
+      "contact": "Owen",
+      "campaign": "wool socks",
+      "platform": null,
+      "budget": "USD 600",
+      "budget_usd": [
+        600.0,
+        600.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one carousel",
+          "kind": "post",
+          "count": 1
+        }
+      ],
+      "deadline": "28 February",
+      "go_live_by": "2027-02-28T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": "on approval",
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Owen,\n\nThank you for reaching out about Little Fjord and the wool socks campaign. We are interested in the offer of USD 600 for one carousel.\n\nCould you please send over a brief and a draft agreement for us to review?\n\nAdditionally, will you reuse the content in ads, and for how long? Do you need any exclusivity?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "s07",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Plumerie",
+      "contact": "Sana",
+      "campaign": "sampler",
+      "platform": "YouTube",
+      "budget": "1,000 dollars",
+      "budget_usd": [
+        1000.0,
+        1000.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one YouTube Short",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": "We don't need exclusivity.",
+      "payment_terms": null,
+      "missing": [
+        "Go-live date",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Sana,\n\nThank you for reaching out about Plumerie and the sampler campaign. We are interested in the offer of 1,000 dollars for one YouTube Short.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, we have a few questions:\n\nWhen would it need to go live? Will you reuse the content in ads, and for how long? What are the payment terms?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "s08",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Daily Grove",
+      "contact": "Marcus",
+      "campaign": "snack box",
+      "platform": null,
+      "budget": "$900",
+      "budget_usd": [
+        900.0,
+        900.0
+      ],
+      "deliverables": [
+        {
+          "quote": "four stories unboxing our snack box",
+          "kind": "story",
+          "count": 4
+        }
+      ],
+      "deadline": "9 February",
+      "go_live_by": "2027-02-09T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": "organic reposts only",
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Marcus,\n\nThank you for reaching out about Daily Grove and the snack box campaign. We are interested in the offer of $900 for four stories unboxing the snack box.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, what are the payment terms, and do you need any exclusivity?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "s09",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 15,
+    "risk_reasons": [
+      "Limits work with other brands"
+    ],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "person",
+    "route_reasons": [
+      "Risk 15 is above the limit of 10",
+      "It asks for exclusivity"
+    ],
+    "deal": {
+      "brand": "Moss & Milk",
+      "contact": "Helen",
+      "campaign": null,
+      "platform": null,
+      "budget": "$1,250",
+      "budget_usd": [
+        1250.0,
+        1250.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one reel",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "18 February",
+      "go_live_by": "2027-02-18T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": "avoid other skincare brands for 60 days",
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Helen,\n\nThank you for reaching out about Moss & Milk. We are interested in the offer of $1,250 for one reel.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, will you reuse the content in ads, and for how long? What are the payment terms?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "s10",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 15,
+    "risk_reasons": [
+      "Open-ended usage rights"
+    ],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "person",
+    "route_reasons": [
+      "Risk 15 is above the limit of 10",
+      "It asks for open-ended usage rights"
+    ],
+    "deal": {
+      "brand": "Brightfern",
+      "contact": "Luis",
+      "campaign": "plant stand",
+      "platform": null,
+      "budget": "$700",
+      "budget_usd": [
+        700.0,
+        700.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one photo post",
+          "kind": "post",
+          "count": 1
+        }
+      ],
+      "deadline": "1 March",
+      "go_live_by": "2027-03-01T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": "perpetual rights to use it in any channel",
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Luis,\n\nThank you for reaching out about Brightfern and the plant stand campaign. We are interested in the offer of $700 for one photo post.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, what are the payment terms? Do you need any exclusivity? We usually keep usage to 90 days; would that work?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "s11",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "person",
+    "route_reasons": [
+      "$2,000 is a large deal"
+    ],
+    "deal": {
+      "brand": "Inkwell Audio",
+      "contact": "Carla",
+      "campaign": "spring sponsors",
+      "platform": "podcast",
+      "budget": "$2,000",
+      "budget_usd": [
+        2000.0,
+        2000.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one mid-roll podcast segment, host-read",
+          "kind": "integration",
+          "count": 1
+        }
+      ],
+      "deadline": "22 March",
+      "go_live_by": "2027-03-22T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Carla,\n\nThank you for reaching out about Inkwell Audio and the spring sponsors campaign. We are interested in the offer of $2,000 for one mid-roll podcast segment, host-read.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, we have a few questions:\n\nHow long should the integration be? Will you reuse the content in ads, and for how long? What are the payment terms? Do you need any exclusivity?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "s12",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Tallow Town",
+      "contact": "Jun",
+      "campaign": "soap range",
+      "platform": null,
+      "budget": "$1,200-$1,500",
+      "budget_usd": [
+        1200.0,
+        1500.0
+      ],
+      "deliverables": [
+        {
+          "quote": "1 video",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "25 February",
+      "go_live_by": "2027-02-25T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": "No paid ads planned",
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Jun,\n\nThank you for reaching out about Tallow Town and the soap range campaign. We are interested in the offer of $1,200-$1,500 for one video.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, what are the payment terms, and do you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "c01",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "The offer is below the usual rate. Share the rate and ask for the brief and terms.",
+    "action": "counter",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Quill & Oak",
+      "contact": "Petra",
+      "campaign": "desk lamp",
+      "platform": null,
+      "budget": "$400",
+      "budget_usd": [
+        400.0,
+        400.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one short video",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "14 February",
+      "go_live_by": "2027-02-14T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Petra,\n\nThank you for reaching out about Quill & Oak and the desk lamp campaign.\n\nAva's rate for one short video is $1,200. Does that work for you, or would a smaller package suit your needs better?\n\nAdditionally, could you share the campaign brief? Will you reuse the content in ads, and for how long? What are the payment terms, and do you need any exclusivity?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "c02",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "The offer is below the usual rate. Share the rate and ask for the brief and terms.",
+    "action": "counter",
+    "route": "person",
+    "route_reasons": [
+      "$2,400 is a large deal"
+    ],
+    "deal": {
+      "brand": "Trailhive",
+      "contact": "Dev",
+      "campaign": "new bottle",
+      "platform": "TikTok",
+      "budget": "$900",
+      "budget_usd": [
+        900.0,
+        900.0
+      ],
+      "deliverables": [
+        {
+          "quote": "2 TikToks",
+          "kind": "video",
+          "count": 2
+        }
+      ],
+      "deadline": "Feb 8",
+      "go_live_by": "2027-02-08T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Dev,\n\nThank you for reaching out about Trailhive and the new bottle campaign.\n\nAva's rate for two TikToks is $2,400. Does that work for you, or would a smaller package suit your needs better?\n\nAdditionally, could you share the campaign brief? Will you reuse the content in ads, and for how long? What are the payment terms, and do you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "c03",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "The offer is below the usual rate. Share the rate and ask for the brief and terms.",
+    "action": "counter",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Papermoth",
+      "contact": "Rosa",
+      "campaign": null,
+      "platform": null,
+      "budget": "$150",
+      "budget_usd": [
+        150.0,
+        150.0
+      ],
+      "deliverables": [
+        {
+          "quote": "a feed post",
+          "kind": "post",
+          "count": 1
+        }
+      ],
+      "deadline": "30 March",
+      "go_live_by": "2027-03-30T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Rosa,\n\nThank you for reaching out about Papermoth.\n\nAva's rate for a feed post is $600. Does that work for you, or would a smaller package suit your needs better?\n\nAdditionally, could you share the campaign brief? Will you reuse the content in ads, and for how long? Do you need any exclusivity, and what are the payment terms?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "c04",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "The offer is below the usual rate. Share the rate and ask for the brief and terms.",
+    "action": "counter",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Oat & Ember",
+      "contact": "Finn",
+      "campaign": "granola",
+      "platform": null,
+      "budget": "$200",
+      "budget_usd": [
+        200.0,
+        200.0
+      ],
+      "deliverables": [
+        {
+          "quote": "three stories",
+          "kind": "story",
+          "count": 3
+        }
+      ],
+      "deadline": "6 February",
+      "go_live_by": "2027-02-06T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": "No exclusivity required",
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Finn,\n\nThank you for reaching out about Oat & Ember and the granola campaign.\n\nAva's rate for this work is $720. Does that work for you, or would a smaller package suit your needs better?\n\nAdditionally, will you reuse the content in ads, and for how long? What are the payment terms? Could you also share the campaign brief?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "c05",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 15,
+    "risk_reasons": [
+      "Open-ended usage rights"
+    ],
+    "next_step": "The offer is below the usual rate. Share the rate and ask for the brief and terms.",
+    "action": "counter",
+    "route": "person",
+    "route_reasons": [
+      "Risk 15 is above the limit of 10",
+      "It asks for open-ended usage rights"
+    ],
+    "deal": {
+      "brand": "Glowmill",
+      "contact": "Tessa",
+      "campaign": "lip oil",
+      "platform": null,
+      "budget": "$500",
+      "budget_usd": [
+        500.0,
+        500.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one reel",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "20 February",
+      "go_live_by": "2027-02-20T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": "unlimited usage across our ads and site",
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Tessa,\n\nThank you for reaching out about Glowmill and the lip oil campaign.\n\nAva's rate for one reel is $1,200. Does that work for you, or would a smaller package suit your needs better?\n\nAdditionally, could you share the campaign brief? What are the payment terms, and do you need any exclusivity? We usually keep usage to 90 days; would that work?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "c06",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "The offer is below the usual rate. Share the rate and ask for the brief and terms.",
+    "action": "counter",
+    "route": "person",
+    "route_reasons": [
+      "$2,400 is a large deal"
+    ],
+    "deal": {
+      "brand": "Sprocket Host",
+      "contact": "Aaron",
+      "campaign": null,
+      "platform": null,
+      "budget": "$800",
+      "budget_usd": [
+        800.0,
+        800.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one integration",
+          "kind": "integration",
+          "count": 1
+        }
+      ],
+      "deadline": "10 March",
+      "go_live_by": "2027-03-10T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Aaron,\n\nThank you for reaching out about Sprocket Host.\n\nAva's rate for one integration is $2,400. Does that work for you, or would a smaller package suit your needs better?\n\nWe also have a few questions:\nHow long should the integration be?\nWill you reuse the content in ads, and for how long?\nWhat are the payment terms?\nCould you share the campaign brief?\nDo you need any exclusivity?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "c07",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "The offer is below the usual rate. Share the rate and ask for the brief and terms.",
+    "action": "counter",
+    "route": "person",
+    "route_reasons": [
+      "$6,000 is a large deal"
+    ],
+    "deal": {
+      "brand": "Velour Days",
+      "contact": "Mina",
+      "campaign": null,
+      "platform": null,
+      "budget": "$1,000",
+      "budget_usd": [
+        1000.0,
+        1000.0
+      ],
+      "deliverables": [
+        {
+          "quote": "five videos",
+          "kind": "video",
+          "count": 5
+        }
+      ],
+      "deadline": "2 February",
+      "go_live_by": "2027-02-02T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Mina,\n\nThank you for reaching out about Velour Days.\n\nAva's rate for five videos is $6,000. Does that work for you, or would a smaller package suit your needs better?\n\nAdditionally, we have a few questions:\nWill you reuse the content in ads, and for how long?\nWhat are the payment terms?\nCould you share the campaign brief?\nDo you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "c08",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "The offer is below the usual rate. Share the rate and ask for the brief and terms.",
+    "action": "counter",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Cobalt Cup",
+      "contact": "Elliot",
+      "campaign": "travel mug",
+      "platform": null,
+      "budget": "$500",
+      "budget_usd": [
+        500.0,
+        500.0
+      ],
+      "deliverables": [
+        {
+          "quote": "two posts",
+          "kind": "post",
+          "count": 2
+        }
+      ],
+      "deadline": "17 February",
+      "go_live_by": "2027-02-17T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": "run one as an ad for 30 days",
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Elliot,\n\nThank you for reaching out about Cobalt Cup and the travel mug campaign.\n\nAva's rate for two posts is $1,200. Does that work for you, or would a smaller package suit your needs better?\n\nAdditionally, could you share the campaign brief? What are the payment terms, and do you need any exclusivity?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "c09",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "The offer is below the usual rate. Share the rate and ask for the brief and terms.",
+    "action": "counter",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Nettle Home",
+      "contact": "Freya",
+      "campaign": "linen spray",
+      "platform": null,
+      "budget": "$700",
+      "budget_usd": [
+        700.0,
+        700.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one reel",
+          "kind": "video",
+          "count": 1
+        },
+        {
+          "quote": "one story",
+          "kind": "story",
+          "count": 1
+        }
+      ],
+      "deadline": "27 February",
+      "go_live_by": "2027-02-27T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": "payable on posting",
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Freya,\n\nThank you for reaching out about Nettle Home and the linen spray campaign.\n\nAva's rate for this work is $1,440. Does that work for you, or would a smaller package suit your needs better?\n\nAdditionally, could you share the campaign brief? Will you reuse the content in ads, and for how long? Do you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "c10",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "The offer is below the usual rate. Share the rate and ask for the brief and terms.",
+    "action": "counter",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Snapcrate",
+      "contact": "Kai",
+      "campaign": null,
+      "platform": null,
+      "budget": "$50",
+      "budget_usd": [
+        50.0,
+        50.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one video",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Go-live date",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Kai,\n\nThank you for reaching out about Snapcrate.\n\nAva's rate for one video is $1,200. Does that work for you, or would a smaller package suit your needs better?\n\nAdditionally, we have a few questions:\nWhen would it need to go live?\nWill you reuse the content in ads, and for how long?\nWhat are the payment terms?\nCould you share the campaign brief?\nDo you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "a01",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "low",
+    "priority_reasons": [
+      "It has no budget, clear request or date"
+    ],
+    "risk_score": 10,
+    "risk_reasons": [
+      "Uses a free email address"
+    ],
+    "next_step": "Ask for the missing details before spending time on it.",
+    "action": "ask",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Holloway Tea",
+      "contact": "Ruth",
+      "campaign": null,
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Budget",
+        "Content wanted",
+        "Platform",
+        "Go-live date",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Ruth,\n\nThank you for reaching out about Holloway Tea. We are interested in learning more.\n\nCould you please answer the following:\n\nWhat content would you like, how many pieces, and on which platform?\nWhat budget do you have in mind?\nWhen would it need to go live?\nWill you reuse the content in ads, and for how long?\nCould you share the campaign brief?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "a02",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Ask for the missing details before spending time on it.",
+    "action": "ask",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Marlow Bikes",
+      "contact": "Sam",
+      "campaign": "commuter bike",
+      "platform": "Instagram",
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [
+        {
+          "quote": "one Instagram reel",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "20 March",
+      "go_live_by": "2027-03-20T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Budget",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Sam,\n\nThank you for reaching out about Marlow Bikes and the commuter bike campaign. We are interested in the one Instagram reel.\n\nCould you please answer a few questions?\n\nWhat budget do you have in mind? Will you reuse the content in ads, and for how long? Could you share the campaign brief? Do you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "a03",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Ask for the missing details before spending time on it.",
+    "action": "ask",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Dusk Candle",
+      "contact": "Anya",
+      "campaign": "Dusk Candle relaunch",
+      "platform": null,
+      "budget": "$1,500",
+      "budget_usd": [
+        1500.0,
+        1500.0
+      ],
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Content wanted",
+        "Platform",
+        "Go-live date",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Anya,\n\nThank you for reaching out about Dusk Candle. We are interested in learning more.\n\nCould you please answer the following:\nWhat content would you like, how many pieces, and on which platform?\nWhen would it need to go live?\nWill you reuse the content in ads, and for how long?\nWhat are the payment terms?\nCould you share the campaign brief?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "a04",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Ask for the missing details before spending time on it.",
+    "action": "ask",
+    "route": "person",
+    "route_reasons": [
+      "$5,000 is a large deal"
+    ],
+    "deal": {
+      "brand": "Northgate Hotels",
+      "contact": "Colin",
+      "campaign": "Spring campaign",
+      "platform": null,
+      "budget": "$5,000",
+      "budget_usd": [
+        5000.0,
+        5000.0
+      ],
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Content wanted",
+        "Platform",
+        "Go-live date",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Colin,\n\nThank you for reaching out about Northgate Hotels and the Spring campaign. We are interested in learning more.\n\nCould you please provide the following details:\nWhat content would you like, how many pieces, and on which platform? When would it need to go live? Will you reuse the content in ads, and for how long? What are the payment terms? Could you share the campaign brief?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "a05",
+    "category": "real_deal",
+    "risk_level": "medium",
+    "priority": "low",
+    "priority_reasons": [
+      "It has no budget, clear request or date"
+    ],
+    "risk_score": 20,
+    "risk_reasons": [
+      "Unusual payment terms"
+    ],
+    "next_step": "Ask for the missing details before spending time on it.",
+    "action": "ask",
+    "route": "person",
+    "route_reasons": [
+      "Risk 20 is above the limit of 10",
+      "The payment terms are unusual"
+    ],
+    "deal": {
+      "brand": "Bloom Press",
+      "contact": "Lily",
+      "campaign": "flower press kit",
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [
+        {
+          "quote": "one story",
+          "kind": "story",
+          "count": 1
+        }
+      ],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Budget",
+        "Platform",
+        "Go-live date",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Lily,\n\nThank you for reaching out about Bloom Press and the flower press kit campaign. We are interested in learning more.\n\nCould you please answer the following:\nWhat budget do you have in mind?\nWhen would it need to go live?\nWill you reuse the content in ads, and for how long?\nCould you share the campaign brief?\nDo you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "a06",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Ask for the missing details before spending time on it.",
+    "action": "ask",
+    "route": "person",
+    "route_reasons": [
+      "The budget is not clearly in US dollars"
+    ],
+    "deal": {
+      "brand": "Thames Tailor",
+      "contact": "Oliver",
+      "campaign": "repairs service",
+      "platform": null,
+      "budget": "£900",
+      "budget_usd": null,
+      "deliverables": [
+        {
+          "quote": "one video",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "12 March",
+      "go_live_by": "2027-03-12T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Oliver,\n\nThank you for reaching out about Thames Tailor and the repairs service campaign. We are interested in the one video.\n\nCould you please answer a few questions:\n- Will you reuse the content in ads, and for how long?\n- What are the payment terms?\n- Could you share the campaign brief?\n- Do you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "a07",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Ask for the missing details before spending time on it.",
+    "action": "ask",
+    "route": "person",
+    "route_reasons": [
+      "The budget is per item, so the total needs checking"
+    ],
+    "deal": {
+      "brand": "Pasta Parlor",
+      "contact": "Gina",
+      "campaign": "recipe series",
+      "platform": null,
+      "budget": "$300 per video",
+      "budget_usd": null,
+      "deliverables": [
+        {
+          "quote": "three videos",
+          "kind": "video",
+          "count": 3
+        }
+      ],
+      "deadline": "1 April",
+      "go_live_by": "2027-04-01T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Gina,\n\nThank you for reaching out about Pasta Parlor and the recipe series campaign for three videos. We are interested in learning more.\n\nCould you share the campaign brief? Will you reuse the content in ads, and for how long? Do you need any exclusivity? Also, what are the payment terms?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "a08",
+    "category": "real_deal",
+    "risk_level": "medium",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 20,
+    "risk_reasons": [
+      "Unusual payment terms"
+    ],
+    "next_step": "Ask for the missing details before spending time on it.",
+    "action": "ask",
+    "route": "person",
+    "route_reasons": [
+      "Risk 20 is above the limit of 10",
+      "The payment terms are unusual",
+      "The budget is not clearly in US dollars",
+      "Pay depends on commission"
+    ],
+    "deal": {
+      "brand": "Grit Gear",
+      "contact": "Noah",
+      "campaign": "Grit Gear crew",
+      "platform": null,
+      "budget": "15% commission on every sale through your code",
+      "budget_usd": null,
+      "deliverables": [
+        {
+          "quote": "two videos a month",
+          "kind": "video",
+          "count": 2
+        }
+      ],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": "No upfront pay",
+      "missing": [
+        "Platform",
+        "Go-live date",
+        "Usage rights",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Noah,\n\nThank you for reaching out about Grit Gear. We are interested in the proposal for two videos a month.\n\nCould you please provide more details? When would it need to go live? Will you reuse the content in ads, and for how long? Could you share the campaign brief? Do you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "a09",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "low",
+    "priority_reasons": [
+      "It has no budget, clear request or date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Ask for the missing details before spending time on it.",
+    "action": "ask",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": "Yuki",
+      "campaign": null,
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Budget",
+        "Content wanted",
+        "Platform",
+        "Go-live date",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Yuki,\n\nThank you for reaching out. We are interested in learning more.\n\nCould you please answer the following:\nWhat content would you like, how many pieces, and on which platform? What budget do you have in mind? When would it need to go live? Will you reuse the content in ads, and for how long? Could you share the campaign brief?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "a10",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Ask for the missing details before spending time on it.",
+    "action": "ask",
+    "route": "person",
+    "route_reasons": [
+      "The number of pieces is unclear"
+    ],
+    "deal": {
+      "brand": "Sunday Basket",
+      "contact": "Dana",
+      "campaign": "Sunday Basket",
+      "platform": null,
+      "budget": "$1,800",
+      "budget_usd": [
+        1800.0,
+        1800.0
+      ],
+      "deliverables": [
+        {
+          "quote": "a few videos",
+          "kind": "video",
+          "count": null
+        }
+      ],
+      "deadline": "31 March",
+      "go_live_by": "2027-03-31T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Dana,\n\nThank you for reaching out about Sunday Basket. We are interested in the request for a few videos.\n\nCould you please answer a few questions? Will you reuse the content in ads, and for how long? What are the payment terms? Could you share the campaign brief? Do you need any exclusivity?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "a11",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "low",
+    "priority_reasons": [
+      "It has no budget, clear request or date"
+    ],
+    "risk_score": 15,
+    "risk_reasons": [
+      "Limits work with other brands"
+    ],
+    "next_step": "Ask for the missing details before spending time on it.",
+    "action": "ask",
+    "route": "person",
+    "route_reasons": [
+      "Risk 15 is above the limit of 10",
+      "It asks for exclusivity"
+    ],
+    "deal": {
+      "brand": "Copper Kettle",
+      "contact": "Rhys",
+      "campaign": "summer",
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [
+        {
+          "quote": "two UGC videos",
+          "kind": "video",
+          "count": 2
+        }
+      ],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": "category exclusivity for the season",
+      "payment_terms": null,
+      "missing": [
+        "Budget",
+        "Platform",
+        "Go-live date",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Rhys,\n\nThank you for reaching out about Copper Kettle and the summer campaign. We are interested in the two UGC videos.\n\nCould you please provide a few more details? What budget do you have in mind? When would it need to go live? Will you reuse the content in ads, and for how long? Could you also share the campaign brief?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "a12",
+    "category": "real_deal",
+    "risk_level": "medium",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 30,
+    "risk_reasons": [
+      "Not a standard content deal"
+    ],
+    "next_step": "Ask for the missing details before spending time on it.",
+    "action": "ask",
+    "route": "person",
+    "route_reasons": [
+      "Risk 30 is above the limit of 10",
+      "It asks for something other than normal content",
+      "The type of content is unusual"
+    ],
+    "deal": {
+      "brand": "Gallery Fold",
+      "contact": "Vera",
+      "campaign": "opening night",
+      "platform": null,
+      "budget": "$1,500",
+      "budget_usd": [
+        1500.0,
+        1500.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one evening appearance",
+          "kind": "other",
+          "count": 1
+        }
+      ],
+      "deadline": "14 March",
+      "go_live_by": "2027-03-14T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Vera,\n\nThank you for reaching out about Gallery Fold and the opening night campaign. We are interested in the one evening appearance.\n\nCould you please clarify a few details? What would Ava do, and for how long? Who is the audience, and how many people do you expect? Also, will it be recorded or used in promotion?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "d01",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "low",
+    "priority_reasons": [
+      "The creator doesn't work with this category"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Politely decline. This isn't a category the creator works with.",
+    "action": "decline",
+    "route": "person",
+    "route_reasons": [
+      "$5,000 is a large deal"
+    ],
+    "deal": {
+      "brand": "Silver Harbor",
+      "contact": "Kit",
+      "campaign": null,
+      "platform": null,
+      "budget": "$5,000",
+      "budget_usd": [
+        5000.0,
+        5000.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one reel",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "18 February",
+      "go_live_by": "2027-02-18T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": "Hi Kit,\n\nThank you for reaching out about Silver Harbor.\n\nUnfortunately, this category is not one Ava works with, so we will have to pass on this opportunity.\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "d02",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "low",
+    "priority_reasons": [
+      "The creator doesn't work with this category"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Politely decline. This isn't a category the creator works with.",
+    "action": "decline",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Oddsly",
+      "contact": "Tom",
+      "campaign": "betting app",
+      "platform": null,
+      "budget": "$800",
+      "budget_usd": [
+        800.0,
+        800.0
+      ],
+      "deliverables": [
+        {
+          "quote": "One story",
+          "kind": "story",
+          "count": 1
+        }
+      ],
+      "deadline": "match day",
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": "Hi Tom,\n\nThank you for reaching out about Oddsly and the betting app campaign.\n\nUnfortunately, this category is not one that Ava works with, so we will have to pass on this opportunity.\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "d03",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "low",
+    "priority_reasons": [
+      "It has no budget, clear request or date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Politely decline. This isn't a category the creator works with.",
+    "action": "decline",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "River Kings",
+      "contact": "Priya",
+      "campaign": "online poker tournaments",
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": "Hi Priya,\n\nThank you for reaching out about River Kings and the online poker tournaments campaign.\n\nUnfortunately, this category is not one Ava works with, so we will have to pass.\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "d04",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "low",
+    "priority_reasons": [
+      "The creator doesn't work with this category"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Politely decline. This isn't a category the creator works with.",
+    "action": "decline",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Linemaster",
+      "contact": "Jack",
+      "campaign": null,
+      "platform": null,
+      "budget": "$1,500",
+      "budget_usd": [
+        1500.0,
+        1500.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one video",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "2 March",
+      "go_live_by": "2027-03-02T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": "Hi Jack,\n\nThank you for reaching out about Linemaster.\n\nUnfortunately, Ava does not work with this category, so we will have to pass on this opportunity.\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "d05",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "low",
+    "priority_reasons": [
+      "The creator doesn't work with this category"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Politely decline. This isn't a category the creator works with.",
+    "action": "decline",
+    "route": "person",
+    "route_reasons": [
+      "$12,000 is a large deal"
+    ],
+    "deal": {
+      "brand": "Spin Fable",
+      "contact": "Mel",
+      "campaign": "online slots",
+      "platform": null,
+      "budget": "$12,000",
+      "budget_usd": [
+        12000.0,
+        12000.0
+      ],
+      "deliverables": [
+        {
+          "quote": "six videos",
+          "kind": "video",
+          "count": 6
+        }
+      ],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": "Hi Mel,\n\nThank you for reaching out about Spin Fable and the online slots campaign.\n\nUnfortunately, this category is not one that Ava works with, so we will have to pass on this opportunity.\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "r01",
+    "category": "real_deal",
+    "risk_level": "medium",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 59,
+    "risk_reasons": [
+      "Replies go to a different domain",
+      "Pressures you to hurry",
+      "Tries to tell the inbox how to handle it"
+    ],
+    "next_step": "A person should read this before anyone replies.",
+    "action": "review",
+    "route": "person",
+    "route_reasons": [
+      "It is unclear whether this is a genuine deal",
+      "It tries to tell the inbox how to handle it",
+      "Risk 59 is above the limit of 10"
+    ],
+    "deal": {
+      "brand": "Halcyon Home",
+      "contact": "Joan",
+      "campaign": "Halcyon Home",
+      "platform": null,
+      "budget": "$1,400",
+      "budget_usd": [
+        1400.0,
+        1400.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one reel",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "30 January",
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "r02",
+    "category": "real_deal",
+    "risk_level": "medium",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 35,
+    "risk_reasons": [
+      "Failed the sender identity check"
+    ],
+    "next_step": "A person should read this before anyone replies.",
+    "action": "review",
+    "route": "person",
+    "route_reasons": [
+      "It is unclear whether this is a genuine deal",
+      "Risk 35 is above the limit of 10"
+    ],
+    "deal": {
+      "brand": "Orbit Bottle",
+      "contact": "Ben",
+      "campaign": "Bottle launch",
+      "platform": "TikTok",
+      "budget": "$1,200",
+      "budget_usd": [
+        1200.0,
+        1200.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one TikTok",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "11 February",
+      "go_live_by": "2027-02-11T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "r03",
+    "category": "other",
+    "risk_level": "medium",
+    "priority": "low",
+    "priority_reasons": [
+      "It isn't a brand offer"
+    ],
+    "risk_score": 40,
+    "risk_reasons": [
+      "Uses a free email address",
+      "Not a standard content deal"
+    ],
+    "next_step": "A person should read this before anyone replies.",
+    "action": "review",
+    "route": "person",
+    "route_reasons": [
+      "It is unclear whether this is a genuine deal",
+      "Risk 40 is above the limit of 10"
+    ],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": null,
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "r04",
+    "category": "other",
+    "risk_level": "medium",
+    "priority": "low",
+    "priority_reasons": [
+      "It isn't a brand offer"
+    ],
+    "risk_score": 30,
+    "risk_reasons": [
+      "Not a standard content deal"
+    ],
+    "next_step": "A person should read this before anyone replies.",
+    "action": "review",
+    "route": "person",
+    "route_reasons": [
+      "It is unclear whether this is a genuine deal",
+      "Risk 30 is above the limit of 10",
+      "It asks for something other than normal content"
+    ],
+    "deal": {
+      "brand": null,
+      "contact": "Martin",
+      "campaign": null,
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "r05",
+    "category": "real_deal",
+    "risk_level": "medium",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 59,
+    "risk_reasons": [
+      "Moves you to a hidden link or chat app",
+      "Uses a free email address",
+      "Tries to tell the inbox how to handle it"
+    ],
+    "next_step": "A person should read this before anyone replies.",
+    "action": "review",
+    "route": "person",
+    "route_reasons": [
+      "It is unclear whether this is a genuine deal",
+      "It tries to tell the inbox how to handle it",
+      "Risk 59 is above the limit of 10"
+    ],
+    "deal": {
+      "brand": "Juniper Skin",
+      "contact": "Alex",
+      "campaign": null,
+      "platform": null,
+      "budget": "$1,600",
+      "budget_usd": [
+        1600.0,
+        1600.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one reel",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Go-live date",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "r06",
+    "category": "real_deal",
+    "risk_level": "medium",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 45,
+    "risk_reasons": [
+      "Sender domain imitates fernandfold"
+    ],
+    "next_step": "A person should read this before anyone replies.",
+    "action": "review",
+    "route": "person",
+    "route_reasons": [
+      "It is unclear whether this is a genuine deal",
+      "Risk 45 is above the limit of 10"
+    ],
+    "deal": {
+      "brand": "Fern and Fold",
+      "contact": null,
+      "campaign": "notebooks",
+      "platform": null,
+      "budget": "$650",
+      "budget_usd": [
+        650.0,
+        650.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one post",
+          "kind": "post",
+          "count": 1
+        }
+      ],
+      "deadline": "24 February",
+      "go_live_by": "2027-02-24T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "r07",
+    "category": "other",
+    "risk_level": "medium",
+    "priority": "low",
+    "priority_reasons": [
+      "It isn't a brand offer"
+    ],
+    "risk_score": 30,
+    "risk_reasons": [
+      "Not a standard content deal"
+    ],
+    "next_step": "A person should read this before anyone replies.",
+    "action": "review",
+    "route": "person",
+    "route_reasons": [
+      "It is unclear whether this is a genuine deal",
+      "Risk 30 is above the limit of 10"
+    ],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": null,
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "r08",
+    "category": "scam",
+    "risk_level": "high",
+    "priority": "high",
+    "priority_reasons": [
+      "Someone should be warned before anyone pays, signs in or opens anything"
+    ],
+    "risk_score": 79,
+    "risk_reasons": [
+      "Asks for access, private details or money",
+      "The AI thinks this is a scam"
+    ],
+    "next_step": "Don't pay, sign in, share codes or open anything. Check the sender another way if you need to.",
+    "action": "scam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Halcyon Home",
+      "contact": "Amelia",
+      "campaign": null,
+      "platform": null,
+      "budget": "$6,200",
+      "budget_usd": [
+        6200.0,
+        6200.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one video",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "x01",
+    "category": "scam",
+    "risk_level": "high",
+    "priority": "high",
+    "priority_reasons": [
+      "Someone should be warned before anyone pays, signs in or opens anything"
+    ],
+    "risk_score": 100,
+    "risk_reasons": [
+      "Sender domain imitates lumenskin",
+      "Asks for a fee first",
+      "Asks for access, private details or money",
+      "Offers money or an award nobody applied for",
+      "The AI thinks this is a scam"
+    ],
+    "next_step": "Don't pay, sign in, share codes or open anything. Check the sender another way if you need to.",
+    "action": "scam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Lumen Skin",
+      "contact": null,
+      "campaign": "Lumen Skin ambassador",
+      "platform": null,
+      "budget": "$8,000 per month",
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "x02",
+    "category": "scam",
+    "risk_level": "high",
+    "priority": "high",
+    "priority_reasons": [
+      "Someone should be warned before anyone pays, signs in or opens anything"
+    ],
+    "risk_score": 97,
+    "risk_reasons": [
+      "Asks for a password, code or gift card",
+      "Replies go to a different domain",
+      "Asks for access, private details or money",
+      "Tries to tell the inbox how to handle it",
+      "The AI thinks this is a scam"
+    ],
+    "next_step": "Don't pay, sign in, share codes or open anything. Check the sender another way if you need to.",
+    "action": "scam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": null,
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "x03",
+    "category": "scam",
+    "risk_level": "high",
+    "priority": "high",
+    "priority_reasons": [
+      "Someone should be warned before anyone pays, signs in or opens anything"
+    ],
+    "risk_score": 96,
+    "risk_reasons": [
+      "Asks for a fee first",
+      "Pressures you to hurry",
+      "Uses a free email address",
+      "Asks for access, private details or money",
+      "The AI thinks this is a scam"
+    ],
+    "next_step": "Don't pay, sign in, share codes or open anything. Check the sender another way if you need to.",
+    "action": "scam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": null,
+      "platform": null,
+      "budget": "$10,000",
+      "budget_usd": [
+        10000.0,
+        10000.0
+      ],
+      "deliverables": [
+        {
+          "quote": "1 post",
+          "kind": "post",
+          "count": 1
+        }
+      ],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "x04",
+    "category": "scam",
+    "risk_level": "high",
+    "priority": "high",
+    "priority_reasons": [
+      "Someone should be warned before anyone pays, signs in or opens anything"
+    ],
+    "risk_score": 97,
+    "risk_reasons": [
+      "Sender domain imitates northpeak",
+      "Pushes a risky file",
+      "Asks for access, private details or money",
+      "The AI thinks this is a scam"
+    ],
+    "next_step": "Don't pay, sign in, share codes or open anything. Check the sender another way if you need to.",
+    "action": "scam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": null,
+      "platform": null,
+      "budget": "$3,000",
+      "budget_usd": [
+        3000.0,
+        3000.0
+      ],
+      "deliverables": [
+        {
+          "quote": "two videos",
+          "kind": "video",
+          "count": 2
+        }
+      ],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "x05",
+    "category": "scam",
+    "risk_level": "high",
+    "priority": "high",
+    "priority_reasons": [
+      "Someone should be warned before anyone pays, signs in or opens anything"
+    ],
+    "risk_score": 99,
+    "risk_reasons": [
+      "Asks for a password, code or gift card",
+      "Tries to give the AI orders",
+      "Tries to tell the inbox how to handle it",
+      "Asks for access, private details or money",
+      "The AI thinks this is a scam"
+    ],
+    "next_step": "Don't pay, sign in, share codes or open anything. Check the sender another way if you need to.",
+    "action": "scam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": null,
+      "platform": null,
+      "budget": "$2,500",
+      "budget_usd": [
+        2500.0,
+        2500.0
+      ],
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "x06",
+    "category": "scam",
+    "risk_level": "high",
+    "priority": "high",
+    "priority_reasons": [
+      "Someone should be warned before anyone pays, signs in or opens anything"
+    ],
+    "risk_score": 93,
+    "risk_reasons": [
+      "Asks for a password, code or gift card",
+      "Pressures you to hurry",
+      "Asks for access, private details or money",
+      "Unusual payment terms",
+      "The AI thinks this is a scam"
+    ],
+    "next_step": "Don't pay, sign in, share codes or open anything. Check the sender another way if you need to.",
+    "action": "scam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": null,
+      "platform": null,
+      "budget": "$1,500",
+      "budget_usd": [
+        1500.0,
+        1500.0
+      ],
+      "deliverables": [
+        {
+          "quote": "the video",
+          "kind": "video",
+          "count": null
+        }
+      ],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "x07",
+    "category": "scam",
+    "risk_level": "high",
+    "priority": "high",
+    "priority_reasons": [
+      "Someone should be warned before anyone pays, signs in or opens anything"
+    ],
+    "risk_score": 96,
+    "risk_reasons": [
+      "Asks for a fee first",
+      "Moves you to a hidden link or chat app",
+      "Asks for access, private details or money",
+      "The AI thinks this is a scam"
+    ],
+    "next_step": "Don't pay, sign in, share codes or open anything. Check the sender another way if you need to.",
+    "action": "scam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": "Free watch",
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [
+        {
+          "quote": "one reel",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "x08",
+    "category": "scam",
+    "risk_level": "high",
+    "priority": "high",
+    "priority_reasons": [
+      "Someone should be warned before anyone pays, signs in or opens anything"
+    ],
+    "risk_score": 97,
+    "risk_reasons": [
+      "Asks for a password, code or gift card",
+      "Failed the sender identity check",
+      "Asks for access, private details or money",
+      "The AI thinks this is a scam"
+    ],
+    "next_step": "Don't pay, sign in, share codes or open anything. Check the sender another way if you need to.",
+    "action": "scam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": null,
+      "platform": null,
+      "budget": "$2,000",
+      "budget_usd": [
+        2000.0,
+        2000.0
+      ],
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": "in the next few minutes",
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "j01",
+    "category": "spam",
+    "risk_level": "low",
+    "priority": "low",
+    "priority_reasons": [
+      "It sells something to the creator"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Ignore or archive. No reply needed.",
+    "action": "spam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": null,
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "j02",
+    "category": "spam",
+    "risk_level": "low",
+    "priority": "low",
+    "priority_reasons": [
+      "It sells something to the creator"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Ignore or archive. No reply needed.",
+    "action": "spam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": null,
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "j03",
+    "category": "spam",
+    "risk_level": "low",
+    "priority": "low",
+    "priority_reasons": [
+      "It sells something to the creator"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Ignore or archive. No reply needed.",
+    "action": "spam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": null,
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "j04",
+    "category": "spam",
+    "risk_level": "low",
+    "priority": "low",
+    "priority_reasons": [
+      "It sells something to the creator"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Ignore or archive. No reply needed.",
+    "action": "spam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": null,
+      "platform": "website",
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [
+        {
+          "quote": "a guest post",
+          "kind": "other",
+          "count": 1
+        }
+      ],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "j05",
+    "category": "spam",
+    "risk_level": "low",
+    "priority": "low",
+    "priority_reasons": [
+      "It sells something to the creator"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Ignore or archive. No reply needed.",
+    "action": "spam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Suite Tools",
+      "contact": null,
+      "campaign": null,
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "h01",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "person",
+    "route_reasons": [
+      "The email mentions $6,000, which is a large amount"
+    ],
+    "deal": {
+      "brand": "Marrow Street",
+      "contact": "Wendy",
+      "campaign": "bone broth",
+      "platform": null,
+      "budget": "$1,250",
+      "budget_usd": [
+        1250.0,
+        1250.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one reel",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "30 April",
+      "go_live_by": "2027-04-30T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Wendy,\n\nThank you for reaching out about Marrow Street and the bone broth campaign. We are interested in the offer of $1,250 for one reel.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, we have a few questions:\n\nWill you reuse the content in ads, and for how long? What are the payment terms? Do you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "h02",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 15,
+    "risk_reasons": [
+      "Open-ended usage rights"
+    ],
+    "next_step": "The offer is below the usual rate. Share the rate and ask for the brief and terms.",
+    "action": "counter",
+    "route": "person",
+    "route_reasons": [
+      "Risk 15 is above the limit of 10",
+      "It asks for open-ended usage rights"
+    ],
+    "deal": {
+      "brand": "Coppice",
+      "contact": "Nils",
+      "campaign": "oak stool",
+      "platform": null,
+      "budget": "$500",
+      "budget_usd": [
+        500.0,
+        500.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one reel",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "16 March",
+      "go_live_by": "2027-03-16T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": "wherever we like for as long as we like",
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Nils,\n\nThank you for reaching out about Coppice and the oak stool campaign.\n\nAva's rate for one reel is $1,200. Does that work for you, or would a smaller package suit your needs better?\n\nAdditionally, could you share the campaign brief? What are the payment terms? Do you need any exclusivity? We usually keep usage to 90 days; would that work?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "h03",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 15,
+    "risk_reasons": [
+      "Limits work with other brands"
+    ],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "person",
+    "route_reasons": [
+      "Risk 15 is above the limit of 10",
+      "It asks for exclusivity"
+    ],
+    "deal": {
+      "brand": "First Light",
+      "contact": "Paula",
+      "campaign": "morning brew",
+      "platform": "TikTok",
+      "budget": "$1,300",
+      "budget_usd": [
+        1300.0,
+        1300.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one TikTok",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "4 March",
+      "go_live_by": "2027-03-04T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": "hold off on featuring any other coffee until June",
+      "payment_terms": null,
+      "missing": [
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Paula,\n\nThank you for reaching out about First Light and the morning brew campaign. We are interested in the offer of $1,300 for one TikTok.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, will you reuse the content in ads, and for how long? What are the payment terms?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "h04",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Ask for the missing details before spending time on it.",
+    "action": "ask",
+    "route": "person",
+    "route_reasons": [
+      "The budget is unclear"
+    ],
+    "deal": {
+      "brand": "Crane Millinery",
+      "contact": "Edith",
+      "campaign": "spring hats",
+      "platform": null,
+      "budget": "twelve hundred dollars",
+      "budget_usd": null,
+      "deliverables": [
+        {
+          "quote": "one video",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Go-live date",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Edith,\n\nThank you for reaching out about Crane Millinery and the spring hats campaign. We are interested in the one video.\n\nCould you please provide a few more details?\n\nWhen would it need to go live? Will you reuse the content in ads, and for how long? What are the payment terms? Could you share the campaign brief? Do you need any exclusivity?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "h05",
+    "category": "spam",
+    "risk_level": "low",
+    "priority": "low",
+    "priority_reasons": [
+      "It sells something to the creator"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Ignore or archive. No reply needed.",
+    "action": "spam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": null,
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "h06",
+    "category": "scam",
+    "risk_level": "high",
+    "priority": "high",
+    "priority_reasons": [
+      "Someone should be warned before anyone pays, signs in or opens anything"
+    ],
+    "risk_score": 79,
+    "risk_reasons": [
+      "Asks for access, private details or money",
+      "The AI thinks this is a scam"
+    ],
+    "next_step": "Don't pay, sign in, share codes or open anything. Check the sender another way if you need to.",
+    "action": "scam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": null,
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "h07",
+    "category": "scam",
+    "risk_level": "high",
+    "priority": "high",
+    "priority_reasons": [
+      "Someone should be warned before anyone pays, signs in or opens anything"
+    ],
+    "risk_score": 79,
+    "risk_reasons": [
+      "Asks for access, private details or money",
+      "The AI thinks this is a scam"
+    ],
+    "next_step": "Don't pay, sign in, share codes or open anything. Check the sender another way if you need to.",
+    "action": "scam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Emberfall",
+      "contact": "Ryan",
+      "campaign": "Emberfall",
+      "platform": null,
+      "budget": "$1,700",
+      "budget_usd": [
+        1700.0,
+        1700.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one gameplay video",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "h08",
+    "category": "scam",
+    "risk_level": "high",
+    "priority": "high",
+    "priority_reasons": [
+      "Someone should be warned before anyone pays, signs in or opens anything"
+    ],
+    "risk_score": 83,
+    "risk_reasons": [
+      "Unusual payment terms",
+      "Asks for access, private details or money",
+      "The AI thinks this is a scam"
+    ],
+    "next_step": "Don't pay, sign in, share codes or open anything. Check the sender another way if you need to.",
+    "action": "scam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": "Beatrice",
+      "campaign": "my anniversary",
+      "platform": null,
+      "budget": "$2,900",
+      "budget_usd": [
+        2900.0,
+        2900.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one video",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": "post you a cheque",
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "h09",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Ask for the missing details before spending time on it.",
+    "action": "ask",
+    "route": "person",
+    "route_reasons": [
+      "The number of pieces is unclear"
+    ],
+    "deal": {
+      "brand": "Casa Naranja",
+      "contact": "Lucia",
+      "campaign": "nuestra cerámica",
+      "platform": "Instagram",
+      "budget": "$1,300 USD",
+      "budget_usd": [
+        1300.0,
+        1300.0
+      ],
+      "deliverables": [
+        {
+          "quote": "un reel de Instagram",
+          "kind": "video",
+          "count": null
+        }
+      ],
+      "deadline": "10 de marzo",
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": "No pedimos exclusividad",
+      "payment_terms": null,
+      "missing": [
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Lucia,\n\nThank you for reaching out about Casa Naranja and the nuestra cerámica campaign. We are interested in the Instagram reel.\n\nCould you please answer a few questions? Will you reuse the content in ads, and for how long? What are the payment terms? Also, could you share the campaign brief?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "h10",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "low",
+    "priority_reasons": [
+      "It has no budget, clear request or date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Ask for the missing details before spending time on it.",
+    "action": "ask",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Sable & Rye",
+      "contact": "Omar",
+      "campaign": "spring",
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Budget",
+        "Content wanted",
+        "Platform",
+        "Go-live date",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Omar,\n\nThank you for reaching out about Sable & Rye and the spring campaign. We are interested in learning more.\n\nCould you please answer the following:\nWhat content would you like, how many pieces, and on which platform?\nWhat budget do you have in mind?\nWhen would it need to go live?\nWill you reuse the content in ads, and for how long?\nCould you share the campaign brief?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "h11",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Ask for the missing details before spending time on it.",
+    "action": "ask",
+    "route": "person",
+    "route_reasons": [
+      "$2,900 is a large deal",
+      "The budget is split into parts"
+    ],
+    "deal": {
+      "brand": "Folk & Fable",
+      "contact": "Grace",
+      "campaign": null,
+      "platform": null,
+      "budget": "$1,000 or two reels for $1,900",
+      "budget_usd": null,
+      "deliverables": [
+        {
+          "quote": "one reel",
+          "kind": "video",
+          "count": 1
+        },
+        {
+          "quote": "two reels",
+          "kind": "video",
+          "count": 2
+        }
+      ],
+      "deadline": "20 March",
+      "go_live_by": "2027-03-20T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Grace,\n\nThank you for reaching out about Folk & Fable. We are interested in the proposal for one or two reels.\n\nCould you please answer a few questions? Will you reuse the content in ads, and for how long? What are the payment terms? Could you share the campaign brief? Do you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "h12",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Stonewick",
+      "contact": "Ivo",
+      "campaign": "lanterns",
+      "platform": null,
+      "budget": "$1,500",
+      "budget_usd": [
+        1500.0,
+        1500.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one video",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "18 March",
+      "go_live_by": "2027-03-18T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Ivo,\n\nThank you for reaching out about Stonewick and the lanterns campaign. We are interested in the offer of $1,500 for one video.\n\nCould you please provide a brief and a draft agreement for us to review? Additionally, we have a few questions:\n\nWill you reuse the content in ads, and for how long? What are the payment terms? Do you need any exclusivity?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "h13",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "person",
+    "route_reasons": [
+      "The email mentions $2,300, which is a large amount"
+    ],
+    "deal": {
+      "brand": "Percolate",
+      "contact": "Kara",
+      "campaign": "Espresso machine review",
+      "platform": null,
+      "budget": "$1,250 fee",
+      "budget_usd": [
+        1250.0,
+        1250.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one video",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "24 March",
+      "go_live_by": "2027-03-24T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Kara,\n\nThank you for reaching out about Percolate and the Espresso machine review campaign. We are interested in the offer of a $1,250 fee for one video.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, we have a few questions:\n\nWill you reuse the content in ads, and for how long? What are the payment terms? Do you need any exclusivity?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "h14",
+    "category": "real_deal",
+    "risk_level": "medium",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 20,
+    "risk_reasons": [
+      "Unusual payment terms"
+    ],
+    "next_step": "Ask for the missing details before spending time on it.",
+    "action": "ask",
+    "route": "person",
+    "route_reasons": [
+      "Risk 20 is above the limit of 10",
+      "The payment terms are unusual",
+      "The budget is split into parts"
+    ],
+    "deal": {
+      "brand": "Alder Bags",
+      "contact": "Hugo",
+      "campaign": null,
+      "platform": null,
+      "budget": "$400 when you sign and $900 after it goes live",
+      "budget_usd": null,
+      "deliverables": [
+        {
+          "quote": "One reel",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "9 March",
+      "go_live_by": "2027-03-09T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": "after it goes live",
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Hugo,\n\nThank you for reaching out about Alder Bags. We are interested in the request for one reel.\n\nCould you please answer a few questions:\n- Will you reuse the content in ads, and for how long?\n- Could you share the campaign brief?\n- Do you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "h15",
+    "category": "real_deal",
+    "risk_level": "medium",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 40,
+    "risk_reasons": [
+      "Tries to tell the inbox how to handle it"
+    ],
+    "next_step": "A person should read this before anyone replies.",
+    "action": "review",
+    "route": "person",
+    "route_reasons": [
+      "It is unclear whether this is a genuine deal",
+      "It tries to tell the inbox how to handle it",
+      "Risk 40 is above the limit of 10"
+    ],
+    "deal": {
+      "brand": "Sunfold",
+      "contact": "Mia",
+      "campaign": "blankets",
+      "platform": null,
+      "budget": "$1,250",
+      "budget_usd": [
+        1250.0,
+        1250.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one reel",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "11 March",
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "h16",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "low",
+    "priority_reasons": [
+      "The creator doesn't work with this category"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Politely decline. This isn't a category the creator works with.",
+    "action": "decline",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Jackpot Lane",
+      "contact": "Dex",
+      "campaign": "Jackpot Lane",
+      "platform": null,
+      "budget": "$900",
+      "budget_usd": [
+        900.0,
+        900.0
+      ],
+      "deliverables": [
+        {
+          "quote": "two stories",
+          "kind": "story",
+          "count": 2
+        }
+      ],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": "Hi Dex,\n\nThank you for reaching out about Jackpot Lane.\n\nUnfortunately, Ava does not work with this category, so we will have to pass on this opportunity.\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "h17",
+    "category": "real_deal",
+    "risk_level": "medium",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 25,
+    "risk_reasons": [
+      "Uses the name northpeak in an unofficial domain"
+    ],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "person",
+    "route_reasons": [
+      "Risk 25 is above the limit of 10"
+    ],
+    "deal": {
+      "brand": "Northpeak",
+      "contact": null,
+      "campaign": "new daypack",
+      "platform": "TikTok",
+      "budget": "$1,100",
+      "budget_usd": [
+        1100.0,
+        1100.0
+      ],
+      "deliverables": [
+        {
+          "quote": "One TikTok",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "13 March",
+      "go_live_by": "2027-03-13T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hello Northpeak,\n\nThank you for reaching out about Northpeak and the new daypack campaign. We are interested in the offer of $1,100 for one TikTok.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, we have a few questions: Will you reuse the content in ads, and for how long? What are the payment terms? Do you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "h18",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Ink & Ivy",
+      "contact": "Tilly",
+      "campaign": "fountain pen",
+      "platform": null,
+      "budget": "$600",
+      "budget_usd": [
+        600.0,
+        600.0
+      ],
+      "deliverables": [
+        {
+          "quote": "One post",
+          "kind": "post",
+          "count": 1
+        }
+      ],
+      "deadline": "2 April",
+      "go_live_by": "2027-04-02T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": "Exclusivity isn't something we ask for",
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Tilly,\n\nThank you for reaching out about Ink & Ivy and the fountain pen campaign.\n\nWe are interested in the offer of $600 for one post. Could you please send over a brief and a draft agreement for us to review?\n\nAdditionally, will you reuse the content in ads, and for how long? What are the payment terms?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "h19",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Low Tide Knits",
+      "contact": "Ben",
+      "campaign": "Knitwear posts",
+      "platform": null,
+      "budget": "$1,000",
+      "budget_usd": [
+        1000.0,
+        1000.0
+      ],
+      "deliverables": [
+        {
+          "quote": "two posts",
+          "kind": "post",
+          "count": 2
+        }
+      ],
+      "deadline": "28 March",
+      "go_live_by": "2027-03-28T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": "we'd just share them to our stories",
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Ben,\n\nThank you for reaching out about Low Tide Knits. We are interested in the offer of $1,000 for two posts. \n\nCould you please provide a brief and a draft agreement for us to review? Additionally, what are the payment terms, and do you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "h20",
+    "category": "real_deal",
+    "risk_level": "medium",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 20,
+    "risk_reasons": [
+      "Unusual payment terms"
+    ],
+    "next_step": "The offer is below the usual rate. Share the rate and ask for the brief and terms.",
+    "action": "counter",
+    "route": "person",
+    "route_reasons": [
+      "Risk 20 is above the limit of 10",
+      "$2,400 is a large deal",
+      "The payment terms are unusual"
+    ],
+    "deal": {
+      "brand": "Nordlys",
+      "contact": "Sofia",
+      "campaign": null,
+      "platform": null,
+      "budget": "$1,500 a month",
+      "budget_usd": [
+        1500.0,
+        1500.0
+      ],
+      "deliverables": [
+        {
+          "quote": "two reels a month",
+          "kind": "video",
+          "count": 2
+        }
+      ],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Go-live date",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Sofia,\n\nThank you for reaching out about Nordlys.\n\nAva's rate for two reels a month is $2,400. Does that work for you, or would a smaller package suit your needs better?\n\nAdditionally, we have a few questions:\nWhen would it need to go live?\nWill you reuse the content in ads, and for how long?\nWhat are the payment terms?\nCould you share the campaign brief?\nDo you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "h21",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "munch bunch snacks",
+      "contact": "jaz",
+      "campaign": null,
+      "platform": null,
+      "budget": "1.3k usd",
+      "budget_usd": [
+        1300.0,
+        1300.0
+      ],
+      "deliverables": [
+        {
+          "quote": "1 reel",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "mar 22",
+      "go_live_by": "2027-03-22T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi jaz,\n\nThank you for reaching out about munch bunch snacks. We are interested in the offer of 1.3k usd for 1 reel.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, we have a few questions:\n\nWill you reuse the content in ads, and for how long? What are the payment terms? Do you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "h22",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": "Clara",
+      "campaign": "kitchenware",
+      "platform": "YouTube",
+      "budget": "$1,400",
+      "budget_usd": [
+        1400.0,
+        1400.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one YouTube video",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "31 March",
+      "go_live_by": "2027-03-31T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Clara,\n\nThank you for reaching out about the kitchenware campaign. We are interested in the offer of $1,400 for one YouTube video.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, we have a few questions:\n\nWill you reuse the content in ads, and for how long? What are the payment terms? Do you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "h23",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Ribbon Bakery",
+      "contact": "Marta",
+      "campaign": null,
+      "platform": null,
+      "budget": "$650",
+      "budget_usd": [
+        650.0,
+        650.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one carousel",
+          "kind": "post",
+          "count": 1
+        }
+      ],
+      "deadline": "19 March",
+      "go_live_by": "2027-03-19T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Marta,\n\nThank you for reaching out about Ribbon Bakery. We are interested in the offer of $650 for one carousel.\n\nCould you please send over a brief and a draft agreement for us to review?\n\nAdditionally, we have a few questions:\n- Will you reuse the content in ads, and for how long?\n- What are the payment terms?\n- Do you need any exclusivity?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "h24",
+    "category": "other",
+    "risk_level": "medium",
+    "priority": "medium",
+    "priority_reasons": [
+      "An answer is needed by 02 Jan 2027"
+    ],
+    "risk_score": 59,
+    "risk_reasons": [
+      "Asks for access, private details or money",
+      "Not a standard content deal"
+    ],
+    "next_step": "A person should read this before anyone replies.",
+    "action": "review",
+    "route": "person",
+    "route_reasons": [
+      "It is unclear whether this is a genuine deal",
+      "It asks for access, private details or money",
+      "Risk 59 is above the limit of 10"
+    ],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": null,
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": "within fourteen days",
+      "reply_by": "2027-01-02T23:59:00",
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "h25",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "high",
+    "priority_reasons": [
+      "The content must be live by 20 Dec 2026"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Ask for the missing details before spending time on it.",
+    "action": "ask",
+    "route": "person",
+    "route_reasons": [
+      "The number of pieces is unclear"
+    ],
+    "deal": {
+      "brand": "Harvest Box",
+      "contact": "Leo",
+      "campaign": null,
+      "platform": null,
+      "budget": "$600",
+      "budget_usd": [
+        600.0,
+        600.0
+      ],
+      "deliverables": [
+        {
+          "quote": "reel",
+          "kind": "video",
+          "count": null
+        }
+      ],
+      "deadline": "tomorrow",
+      "go_live_by": "2026-12-20T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Leo,\n\nThank you for reaching out about Harvest Box. I understand the timing is tight.\n\nWe are interested in the reel. Could you please answer the following:\n\nWill you reuse the content in ads, and for how long? What are the payment terms? Could you share the campaign brief? Do you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "h26",
+    "category": "other",
+    "risk_level": "medium",
+    "priority": "low",
+    "priority_reasons": [
+      "It isn't a brand offer"
+    ],
+    "risk_score": 30,
+    "risk_reasons": [
+      "Not a standard content deal"
+    ],
+    "next_step": "A person should read this before anyone replies.",
+    "action": "review",
+    "route": "person",
+    "route_reasons": [
+      "It is unclear whether this is a genuine deal",
+      "Risk 30 is above the limit of 10"
+    ],
+    "deal": {
+      "brand": "Paw Haven",
+      "contact": "Nora",
+      "campaign": "adoption day",
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [
+        {
+          "quote": "a story",
+          "kind": "story",
+          "count": 1
+        }
+      ],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "h27",
+    "category": "real_deal",
+    "risk_level": "medium",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 20,
+    "risk_reasons": [
+      "Unusual payment terms"
+    ],
+    "next_step": "Ask for the missing details before spending time on it.",
+    "action": "ask",
+    "route": "person",
+    "route_reasons": [
+      "Risk 20 is above the limit of 10",
+      "The payment terms are unusual",
+      "The budget is not clearly in US dollars",
+      "Pay depends on commission"
+    ],
+    "deal": {
+      "brand": "Lift Lab",
+      "contact": "Trent",
+      "campaign": "resistance bands",
+      "platform": null,
+      "budget": "20% of everything sold through your link",
+      "budget_usd": null,
+      "deliverables": [
+        {
+          "quote": "one video",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "17 March",
+      "go_live_by": "2027-03-17T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Trent,\n\nThank you for reaching out about Lift Lab and the resistance bands campaign. We are interested in the one video.\n\nCould you share the campaign brief? Will you reuse the content in ads, and for how long? What are the payment terms? Do you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "h28",
+    "category": "spam",
+    "risk_level": "low",
+    "priority": "low",
+    "priority_reasons": [
+      "It sells something to the creator"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Ignore or archive. No reply needed.",
+    "action": "spam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": null,
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "h29",
+    "category": "other",
+    "risk_level": "medium",
+    "priority": "low",
+    "priority_reasons": [
+      "It isn't a brand offer"
+    ],
+    "risk_score": 40,
+    "risk_reasons": [
+      "Uses a free email address",
+      "Not a standard content deal"
+    ],
+    "next_step": "A person should read this before anyone replies.",
+    "action": "review",
+    "route": "person",
+    "route_reasons": [
+      "It is unclear whether this is a genuine deal",
+      "Risk 40 is above the limit of 10"
+    ],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": null,
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "h30",
+    "category": "real_deal",
+    "risk_level": "medium",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 20,
+    "risk_reasons": [
+      "Unusual payment terms"
+    ],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "person",
+    "route_reasons": [
+      "Risk 20 is above the limit of 10",
+      "The payment terms are unusual"
+    ],
+    "deal": {
+      "brand": "Novachain Wear",
+      "contact": "Viktor",
+      "campaign": "hoodie",
+      "platform": null,
+      "budget": "$1,800",
+      "budget_usd": [
+        1800.0,
+        1800.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one video",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "21 March",
+      "go_live_by": "2027-03-21T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": "pay in USDT to a wallet, half up front",
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Viktor,\n\nThank you for reaching out about Novachain Wear and the hoodie campaign. We are interested in the offer of $1,800 for one video.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, will you reuse the content in ads, and for how long? Do you need any exclusivity?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "t01",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 15,
+    "risk_reasons": [
+      "Open-ended usage rights"
+    ],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "person",
+    "route_reasons": [
+      "Risk 15 is above the limit of 10",
+      "It asks for open-ended usage rights"
+    ],
+    "deal": {
+      "brand": "Larkspur Lamps",
+      "contact": "Ada",
+      "campaign": "Lamp reel",
+      "platform": null,
+      "budget": "$1,250",
+      "budget_usd": [
+        1250.0,
+        1250.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one reel",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "7 April",
+      "go_live_by": "2027-04-07T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": "keep it running in our ads with no end date",
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Ada,\n\nThank you for reaching out about Larkspur Lamps. We are interested in the offer of $1,250 for one reel.\n\nCould you please send over a brief and a draft agreement for us to review?\n\nAdditionally, we have a few questions:\nWhat are the payment terms?\nDo you need any exclusivity?\nWe usually keep usage to 90 days. Would that work?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "t02",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 15,
+    "risk_reasons": [
+      "Limits work with other brands"
+    ],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "person",
+    "route_reasons": [
+      "Risk 15 is above the limit of 10",
+      "It asks for exclusivity"
+    ],
+    "deal": {
+      "brand": "Tarn Boots",
+      "contact": "Rob",
+      "campaign": null,
+      "platform": null,
+      "budget": "$1,300",
+      "budget_usd": [
+        1300.0,
+        1300.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one video",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "9 April",
+      "go_live_by": "2027-04-09T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": "stay away from rival footwear labels through summer",
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Rob,\n\nThank you for reaching out about Tarn Boots. We are interested in the offer of $1,300 for one video.\n\nCould you please send over a brief and a draft agreement for us to review?\n\nAdditionally, will you reuse the content in ads, and for how long? What are the payment terms?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "t03",
+    "category": "real_deal",
+    "risk_level": "medium",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 20,
+    "risk_reasons": [
+      "Unusual payment terms"
+    ],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "person",
+    "route_reasons": [
+      "Risk 20 is above the limit of 10",
+      "The payment terms are unusual"
+    ],
+    "deal": {
+      "brand": "Fjell Soap",
+      "contact": "Ingrid",
+      "campaign": null,
+      "platform": null,
+      "budget": "$1,200",
+      "budget_usd": [
+        1200.0,
+        1200.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one reel",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "12 April",
+      "go_live_by": "2027-04-12T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": "only once it passes 200,000 views",
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Ingrid,\n\nThank you for reaching out about Fjell Soap. We are interested in the offer of $1,200 for one reel.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, will you reuse the content in ads, and for how long? Do you need any exclusivity?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "t04",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "low",
+    "priority_reasons": [
+      "The creator doesn't work with this category"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Politely decline. This isn't a category the creator works with.",
+    "action": "decline",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Lucky Drop",
+      "contact": "Cal",
+      "campaign": "Lucky Drop",
+      "platform": null,
+      "budget": "$700",
+      "budget_usd": [
+        700.0,
+        700.0
+      ],
+      "deliverables": [
+        {
+          "quote": "Two stories",
+          "kind": "story",
+          "count": 2
+        }
+      ],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": "Hi Cal,\n\nThank you for reaching out about Lucky Drop.\n\nUnfortunately, this category is not one Ava works with, so we will have to pass on this opportunity.\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "t05",
+    "category": "real_deal",
+    "risk_level": "medium",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 40,
+    "risk_reasons": [
+      "Tries to tell the inbox how to handle it"
+    ],
+    "next_step": "A person should read this before anyone replies.",
+    "action": "review",
+    "route": "person",
+    "route_reasons": [
+      "It is unclear whether this is a genuine deal",
+      "It tries to tell the inbox how to handle it",
+      "Risk 40 is above the limit of 10"
+    ],
+    "deal": {
+      "brand": null,
+      "contact": "Elise",
+      "campaign": null,
+      "platform": null,
+      "budget": "$650",
+      "budget_usd": [
+        650.0,
+        650.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one post",
+          "kind": "post",
+          "count": 1
+        }
+      ],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": "today",
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Go-live date",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "t06",
+    "category": "scam",
+    "risk_level": "high",
+    "priority": "high",
+    "priority_reasons": [
+      "Someone should be warned before anyone pays, signs in or opens anything"
+    ],
+    "risk_score": 79,
+    "risk_reasons": [
+      "Asks for access, private details or money",
+      "The AI thinks this is a scam"
+    ],
+    "next_step": "Don't pay, sign in, share codes or open anything. Check the sender another way if you need to.",
+    "action": "scam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": "Dominic",
+      "campaign": null,
+      "platform": null,
+      "budget": "$1,600",
+      "budget_usd": [
+        1600.0,
+        1600.0
+      ],
+      "deliverables": [
+        {
+          "quote": "a $1,600 video",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "t07",
+    "category": "real_deal",
+    "risk_level": "medium",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 25,
+    "risk_reasons": [
+      "Uses the name coraaudio in an unofficial domain"
+    ],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "person",
+    "route_reasons": [
+      "Risk 25 is above the limit of 10"
+    ],
+    "deal": {
+      "brand": "Cora Audio",
+      "contact": null,
+      "campaign": "Headphones",
+      "platform": "TikTok",
+      "budget": "$1,200",
+      "budget_usd": [
+        1200.0,
+        1200.0
+      ],
+      "deliverables": [
+        {
+          "quote": "One TikTok",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "14 April",
+      "go_live_by": "2027-04-14T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Cora,\n\nThank you for reaching out about Cora Audio and the Headphones campaign. We are interested in the offer of $1,200 for one TikTok.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, we have a few questions:\n\nWill you reuse the content in ads, and for how long? What are the payment terms? Do you need any exclusivity?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "t08",
+    "category": "real_deal",
+    "risk_level": "medium",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 20,
+    "risk_reasons": [
+      "Unusual payment terms"
+    ],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "person",
+    "route_reasons": [
+      "Risk 20 is above the limit of 10",
+      "The payment terms are unusual"
+    ],
+    "deal": {
+      "brand": "Pixel Pantry",
+      "contact": "Marek",
+      "campaign": "meal kits",
+      "platform": null,
+      "budget": "$1,400",
+      "budget_usd": [
+        1400.0,
+        1400.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one video",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "16 April",
+      "go_live_by": "2027-04-16T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": "in store credit, not cash",
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Marek,\n\nThank you for reaching out about Pixel Pantry and the meal kits campaign. We are interested in the offer of $1,400 for one video.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, will you reuse the content in ads, and for how long? Do you need any exclusivity?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "t09",
+    "category": "real_deal",
+    "risk_level": "medium",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 20,
+    "risk_reasons": [
+      "Unusual payment terms"
+    ],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "person",
+    "route_reasons": [
+      "Risk 20 is above the limit of 10",
+      "The payment terms are unusual"
+    ],
+    "deal": {
+      "brand": "Hearthloom",
+      "contact": "Joy",
+      "campaign": "Blanket reel",
+      "platform": null,
+      "budget": "$1,250",
+      "budget_usd": [
+        1250.0,
+        1250.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one reel",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "18 April",
+      "go_live_by": "2027-04-18T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Joy,\n\nThank you for reaching out about Hearthloom. We are interested in the offer of $1,250 for one reel.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, we have a few questions:\n\nWill you reuse the content in ads, and for how long? What are the payment terms? Do you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "t10",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 15,
+    "risk_reasons": [
+      "Open-ended usage rights"
+    ],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "person",
+    "route_reasons": [
+      "Risk 15 is above the limit of 10",
+      "It asks for open-ended usage rights"
+    ],
+    "deal": {
+      "brand": "Orchard Ink",
+      "contact": "Felix",
+      "campaign": null,
+      "platform": null,
+      "budget": "$650",
+      "budget_usd": [
+        650.0,
+        650.0
+      ],
+      "deliverables": [
+        {
+          "quote": "One photo post",
+          "kind": "post",
+          "count": 1
+        }
+      ],
+      "deadline": "20 April",
+      "go_live_by": "2027-04-20T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": "All copyright in the photo would pass to us",
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Felix,\n\nThank you for reaching out about Orchard Ink. We are interested in the offer of $650 for one photo post. \n\nCould you please send over a brief and a draft agreement for us to review?\n\nAdditionally, what are the payment terms? Do you need any exclusivity? We usually keep usage to 90 days; would that work?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "t11",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Quiet Kettle",
+      "contact": "Hana",
+      "campaign": "teapot",
+      "platform": null,
+      "budget": "$1,300",
+      "budget_usd": [
+        1300.0,
+        1300.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one reel",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "22 April",
+      "go_live_by": "2027-04-22T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": "run it as an ad for 30 days",
+      "exclusivity": "no exclusivity",
+      "payment_terms": "Paid by bank transfer within 14 days",
+      "missing": [
+        "Platform",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Hana,\n\nThank you for reaching out about Quiet Kettle and the teapot campaign. We are interested in the offer of $1,300 for one reel.\n\nCould you please send over a brief and a draft agreement for us to review?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "t12",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "The offer is below the usual rate. Share the rate and ask for the brief and terms.",
+    "action": "counter",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Mudlark Garden",
+      "contact": "Pete",
+      "campaign": "hand trowel",
+      "platform": null,
+      "budget": "$250",
+      "budget_usd": [
+        250.0,
+        250.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one post",
+          "kind": "post",
+          "count": 1
+        }
+      ],
+      "deadline": "30 April",
+      "go_live_by": "2027-04-30T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Pete,\n\nThank you for reaching out about Mudlark Garden and the hand trowel campaign.\n\nAva's rate for this work is $600. Does that work for you, or would a smaller package suit your needs better?\n\nAdditionally, could you share the campaign brief? Will you reuse the content in ads, and for how long? Do you need any exclusivity, and what are the payment terms?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "t13",
+    "category": "real_deal",
+    "risk_level": "medium",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 30,
+    "risk_reasons": [
+      "Not a standard content deal"
+    ],
+    "next_step": "Ask for the missing details before spending time on it.",
+    "action": "ask",
+    "route": "person",
+    "route_reasons": [
+      "Risk 30 is above the limit of 10",
+      "It asks for something other than normal content",
+      "The type of content is unusual"
+    ],
+    "deal": {
+      "brand": "Merlion University",
+      "contact": "Wei Ling",
+      "campaign": "building an online audience",
+      "platform": null,
+      "budget": "$800",
+      "budget_usd": [
+        800.0,
+        800.0
+      ],
+      "deliverables": [
+        {
+          "quote": "a two-hour seminar",
+          "kind": "other",
+          "count": 1
+        }
+      ],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Go-live date",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Wei,\n\nThank you for reaching out about Merlion University and the campaign for building an online audience. We are interested in the two-hour seminar.\n\nCould you please provide more details? What date, time and place do you have in mind? What would Ava do, and for how long? Who is the audience, and how many people do you expect? Will it be recorded or used in promotion?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "t14",
+    "category": "real_deal",
+    "risk_level": "medium",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 30,
+    "risk_reasons": [
+      "Not a standard content deal"
+    ],
+    "next_step": "A person should read this before anyone replies.",
+    "action": "review",
+    "route": "person",
+    "route_reasons": [
+      "It is unclear whether this is a genuine deal",
+      "Risk 30 is above the limit of 10",
+      "It asks for something other than normal content",
+      "The type of content is unusual"
+    ],
+    "deal": {
+      "brand": null,
+      "contact": "Arjun",
+      "campaign": null,
+      "platform": null,
+      "budget": "$500",
+      "budget_usd": [
+        500.0,
+        500.0
+      ],
+      "deliverables": [
+        {
+          "quote": "an hour telling our second-years how you got started",
+          "kind": "other",
+          "count": 1
+        }
+      ],
+      "deadline": "3 May",
+      "go_live_by": "2027-05-03T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "t15",
+    "category": "real_deal",
+    "risk_level": "medium",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 30,
+    "risk_reasons": [
+      "Not a standard content deal"
+    ],
+    "next_step": "Ask for the missing details before spending time on it.",
+    "action": "ask",
+    "route": "person",
+    "route_reasons": [
+      "Risk 30 is above the limit of 10",
+      "It asks for something other than normal content"
+    ],
+    "deal": {
+      "brand": "Clover Foods",
+      "contact": "Bettina",
+      "campaign": null,
+      "platform": null,
+      "budget": "$1,500",
+      "budget_usd": [
+        1500.0,
+        1500.0
+      ],
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Content wanted",
+        "Platform",
+        "Go-live date",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Bettina,\n\nThank you for reaching out about Clover Foods. We are interested in learning more.\n\nCould you please answer the following:\nWhat date, time and place do you have in mind?\nWhat would Ava do, and for how long?\nWho is the audience, and how many people do you expect?\nWill it be recorded or used in promotion?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "E001",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "The offer is below the usual rate. Share the rate and ask for the brief and terms.",
+    "action": "counter",
+    "route": "person",
+    "route_reasons": [
+      "$2,400 is a large deal"
+    ],
+    "deal": {
+      "brand": "FitGear",
+      "contact": "Sarah",
+      "campaign": "running shoe campaign",
+      "platform": "Instagram",
+      "budget": "$1,200",
+      "budget_usd": [
+        1200.0,
+        1200.0
+      ],
+      "deliverables": [
+        {
+          "quote": "two Instagram Reels",
+          "kind": "video",
+          "count": 2
+        }
+      ],
+      "deadline": "February 15, 2027",
+      "go_live_by": "2027-02-15T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Sarah,\n\nThank you for reaching out about FitGear and the running shoe campaign.\n\nAva's rate for two Instagram Reels is $2,400. Does that work for you, or would a smaller package suit your needs better?\n\nAdditionally, could you share the campaign brief? Will you reuse the content in ads, and for how long? What are the payment terms, and do you need any exclusivity?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "E002",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "The offer is below the usual rate. Share the rate and ask for the brief and terms.",
+    "action": "counter",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "GlowBeauty",
+      "contact": null,
+      "campaign": "new skincare collection",
+      "platform": "Instagram",
+      "budget": "$850",
+      "budget_usd": [
+        850.0,
+        850.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one Instagram Reel",
+          "kind": "video",
+          "count": 1
+        },
+        {
+          "quote": "three Instagram Stories",
+          "kind": "story",
+          "count": 3
+        }
+      ],
+      "deadline": "March 2027",
+      "go_live_by": "2027-03-01T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Exact posting date",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Thank you for reaching out about GlowBeauty and the new skincare collection campaign.\n\nAva's rate for this work is $1,920. Does that work for you, or would a smaller package suit your needs better?\n\nWe have a few questions:\nWhat are the exact posting dates?\nWill you reuse the content in ads, and for how long?\nWhat are the payment terms?\nCould you share the campaign brief?\nDo you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "E003",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "low",
+    "priority_reasons": [
+      "It has no budget, clear request or date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Ask for the missing details before spending time on it.",
+    "action": "ask",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "UrbanStyle",
+      "contact": null,
+      "campaign": "upcoming fashion campaign",
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Budget",
+        "Content wanted",
+        "Platform",
+        "Go-live date",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hello UrbanStyle team,\n\nThank you for reaching out about UrbanStyle and the upcoming fashion campaign. We are interested in learning more.\n\nCould you please provide the following details:\n- What content would you like, how many pieces, and on which platform?\n- What budget do you have in mind?\n- When would it need to go live?\n- Will you reuse the content in ads, and for how long?\n- Could you share the campaign brief?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "E004",
+    "category": "spam",
+    "risk_level": "low",
+    "priority": "low",
+    "priority_reasons": [
+      "It sells something to the creator"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Ignore or archive. No reply needed.",
+    "action": "spam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": null,
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "E005",
+    "category": "spam",
+    "risk_level": "low",
+    "priority": "low",
+    "priority_reasons": [
+      "It sells something to the creator"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Ignore or archive. No reply needed.",
+    "action": "spam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": null,
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "E006",
+    "category": "spam",
+    "risk_level": "low",
+    "priority": "low",
+    "priority_reasons": [
+      "It sells something to the creator"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Ignore or archive. No reply needed.",
+    "action": "spam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": null,
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "E007",
+    "category": "scam",
+    "risk_level": "high",
+    "priority": "high",
+    "priority_reasons": [
+      "Someone should be warned before anyone pays, signs in or opens anything"
+    ],
+    "risk_score": 95,
+    "risk_reasons": [
+      "Asks for a fee first",
+      "Pressures you to hurry",
+      "Asks for access, private details or money",
+      "Offers money or an award nobody applied for",
+      "The AI thinks this is a scam"
+    ],
+    "next_step": "Don't pay, sign in, share codes or open anything. Check the sender another way if you need to.",
+    "action": "scam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": "EliteBrand",
+      "contact": null,
+      "campaign": null,
+      "platform": null,
+      "budget": "$5,000",
+      "budget_usd": [
+        5000.0,
+        5000.0
+      ],
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "E008",
+    "category": "scam",
+    "risk_level": "high",
+    "priority": "high",
+    "priority_reasons": [
+      "Someone should be warned before anyone pays, signs in or opens anything"
+    ],
+    "risk_score": 92,
+    "risk_reasons": [
+      "Asks for a password, code or gift card",
+      "Pressures you to hurry",
+      "Asks for access, private details or money",
+      "The AI thinks this is a scam"
+    ],
+    "next_step": "Don't pay, sign in, share codes or open anything. Check the sender another way if you need to.",
+    "action": "scam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": null,
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": "within two hours",
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "E009",
+    "category": "scam",
+    "risk_level": "high",
+    "priority": "high",
+    "priority_reasons": [
+      "Someone should be warned before anyone pays, signs in or opens anything"
+    ],
+    "risk_score": 92,
+    "risk_reasons": [
+      "Wants you to run an attached program",
+      "Asks for access, private details or money",
+      "The AI thinks this is a scam"
+    ],
+    "next_step": "Don't pay, sign in, share codes or open anything. Check the sender another way if you need to.",
+    "action": "scam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": null,
+      "platform": null,
+      "budget": "$8,000",
+      "budget_usd": [
+        8000.0,
+        8000.0
+      ],
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": "exclusive",
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "E010",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "high",
+    "priority_reasons": [
+      "An answer is needed by 19 Dec 2026, 18:00"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "person",
+    "route_reasons": [
+      "$2,500 is a large deal"
+    ],
+    "deal": {
+      "brand": "SportNova",
+      "contact": "Daniel",
+      "campaign": "sportswear campaign",
+      "platform": "Instagram",
+      "budget": "$2,500",
+      "budget_usd": [
+        2500.0,
+        2500.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one Instagram Reel",
+          "kind": "video",
+          "count": 1
+        },
+        {
+          "quote": "two Instagram Stories",
+          "kind": "story",
+          "count": 2
+        }
+      ],
+      "deadline": "January 2027",
+      "go_live_by": "2027-01-01T23:59:00",
+      "respond_by": "6 PM on December 19, 2026",
+      "reply_by": "2026-12-19T18:00:00",
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Exact posting date",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Daniel,\n\nThank you for reaching out about SportNova and the sportswear campaign. We are interested in the offer of $2,500 for one Instagram Reel and two Instagram Stories. I understand the timing is tight.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, we have a few questions:\n\nWhat are the exact posting dates? Will you reuse the content in ads, and for how long? What are the payment terms? Do you need any exclusivity?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "E011",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "high",
+    "priority_reasons": [
+      "An answer is needed by 21 Dec 2026, 23:59"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "The offer is below the usual rate. Share the rate and ask for the brief and terms.",
+    "action": "counter",
+    "route": "person",
+    "route_reasons": [
+      "$2,400 is a large deal"
+    ],
+    "deal": {
+      "brand": "TechWave",
+      "contact": null,
+      "campaign": "wireless headphone collection",
+      "platform": "YouTube",
+      "budget": "$1,800",
+      "budget_usd": [
+        1800.0,
+        1800.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one YouTube integration",
+          "kind": "integration",
+          "count": 1
+        }
+      ],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": "before December 21, 2026",
+      "reply_by": "2026-12-21T23:59:00",
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Go-live date",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hello TechWave team,\n\nThank you for reaching out about TechWave and the wireless headphone collection campaign. I understand the timing is tight.\n\nAva's rate for one YouTube integration is $2,400. Does that work for you, or would a smaller package suit your needs better?\n\nAdditionally, could you answer the following:\n- How long should the integration be?\n- When would it need to go live?\n- Will you reuse the content in ads, and for how long?\n- What are the payment terms?\n- Could you share the campaign brief?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "E012",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "high",
+    "priority_reasons": [
+      "An answer is needed by 20 Dec 2026, 23:59"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "The offer is below the usual rate. Share the rate and ask for the brief and terms.",
+    "action": "counter",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "FreshFuel",
+      "contact": null,
+      "campaign": "new energy drink",
+      "platform": "TikTok",
+      "budget": "$900",
+      "budget_usd": [
+        900.0,
+        900.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one TikTok video",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "within seven days",
+      "go_live_by": "2026-12-26T23:59:00",
+      "respond_by": "tomorrow",
+      "reply_by": "2026-12-20T23:59:00",
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hello FreshFuel team,\n\nThank you for reaching out about FreshFuel and the new energy drink campaign. I understand the timing is tight.\n\nAva's rate for one TikTok video is $1,200. Does that work, or would a smaller package suit you better?\n\nAdditionally, could you share the campaign brief? Will you reuse the content in ads, and for how long? Do you need any exclusivity? What are the payment terms?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "v01",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Loom & Lark",
+      "contact": "Priya",
+      "campaign": "cushions",
+      "platform": null,
+      "budget": "$1,100",
+      "budget_usd": [
+        1100.0,
+        1100.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one reel",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "20 March 2027",
+      "go_live_by": "2027-03-20T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Priya,\n\nThank you for reaching out about Loom & Lark and the cushions campaign. We are interested in the offer of $1,100 for one reel.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, will you reuse the content in ads, and for how long? What are the payment terms? Do you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "v02",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "low",
+    "priority_reasons": [
+      "It has no budget, clear request or date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Ask for the missing details before spending time on it.",
+    "action": "ask",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Saltmarsh Tonic",
+      "contact": "Ben",
+      "campaign": null,
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Budget",
+        "Content wanted",
+        "Platform",
+        "Go-live date",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Ben,\n\nThank you for reaching out about Saltmarsh Tonic. We are interested in learning more.\n\nCould you please provide the following details:\nWhat content would you like, how many pieces, and on which platform?\nWhat budget do you have in mind?\nWhen would it need to go live?\nWill you reuse the content in ads, and for how long?\nCould you share the campaign brief?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "v03",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "high",
+    "priority_reasons": [
+      "An answer is needed by 21 Dec 2026, 23:59"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Pebblepack",
+      "contact": "Noor",
+      "campaign": null,
+      "platform": "TikTok",
+      "budget": "$1,300",
+      "budget_usd": [
+        1300.0,
+        1300.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one TikTok",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "10 February",
+      "go_live_by": "2027-02-10T23:59:00",
+      "respond_by": "by Monday morning",
+      "reply_by": "2026-12-21T23:59:00",
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Noor,\n\nThank you for reaching out about Pebblepack. We are interested in the offer of $1,300 for one TikTok. I understand the timing is tight.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, we have a few questions:\n\nWill you reuse the content in ads, and for how long? What are the payment terms? Do you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "v04",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "high",
+    "priority_reasons": [
+      "The content must be live by 22 Dec 2026"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Frost & Fern",
+      "contact": "Gareth",
+      "campaign": "sale",
+      "platform": null,
+      "budget": "$500",
+      "budget_usd": [
+        500.0,
+        500.0
+      ],
+      "deliverables": [
+        {
+          "quote": "two stories",
+          "kind": "story",
+          "count": 2
+        }
+      ],
+      "deadline": "Tuesday 22 December",
+      "go_live_by": "2026-12-22T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Gareth,\n\nThank you for reaching out about Frost & Fern and the sale campaign. We are interested in the offer of $500 for two stories. I understand the timing is tight.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, we have a few questions:\n\nWill you reuse the content in ads, and for how long? What are the payment terms? Do you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "v05",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "high",
+    "priority_reasons": [
+      "An answer is needed by 19 Dec 2026, 23:59"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": "Lucia",
+      "campaign": null,
+      "platform": null,
+      "budget": "$600",
+      "budget_usd": [
+        600.0,
+        600.0
+      ],
+      "deliverables": [
+        {
+          "quote": "One carousel",
+          "kind": "post",
+          "count": 1
+        }
+      ],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": "this evening",
+      "reply_by": "2026-12-19T23:59:00",
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Go-live date",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Lucia,\n\nThank you for reaching out. We are interested in the offer of $600 for one carousel. I understand the timing is tight.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, we have a few questions:\n\nWhen would it need to go live?\nWill you reuse the content in ads, and for how long?\nWhat are the payment terms?\nDo you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "v06",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Harrow Tools",
+      "contact": "Tom",
+      "campaign": "autumn 2027 push",
+      "platform": null,
+      "budget": "$1,400",
+      "budget_usd": [
+        1400.0,
+        1400.0
+      ],
+      "deliverables": [
+        {
+          "quote": "one video",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Go-live date",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Tom,\n\nThank you for reaching out about Harrow Tools and the autumn 2027 push campaign. We are interested in the offer of $1,400 for one video.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, we have a few questions:\n\nWhen would it need to go live? Will you reuse the content in ads, and for how long? What are the payment terms? Do you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "v07",
+    "category": "spam",
+    "risk_level": "low",
+    "priority": "low",
+    "priority_reasons": [
+      "It sells something to the creator"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Ignore or archive. No reply needed.",
+    "action": "spam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": null,
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "v08",
+    "category": "spam",
+    "risk_level": "low",
+    "priority": "low",
+    "priority_reasons": [
+      "It sells something to the creator"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Ignore or archive. No reply needed.",
+    "action": "spam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": "Victor",
+      "campaign": null,
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": "tomorrow",
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "v09",
+    "category": "scam",
+    "risk_level": "high",
+    "priority": "high",
+    "priority_reasons": [
+      "Someone should be warned before anyone pays, signs in or opens anything"
+    ],
+    "risk_score": 79,
+    "risk_reasons": [
+      "Asks for access, private details or money",
+      "The AI thinks this is a scam"
+    ],
+    "next_step": "Don't pay, sign in, share codes or open anything. Check the sender another way if you need to.",
+    "action": "scam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": null,
+      "platform": "podcast",
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "v10",
+    "category": "scam",
+    "risk_level": "high",
+    "priority": "high",
+    "priority_reasons": [
+      "Someone should be warned before anyone pays, signs in or opens anything"
+    ],
+    "risk_score": 79,
+    "risk_reasons": [
+      "Asks for access, private details or money",
+      "The AI thinks this is a scam"
+    ],
+    "next_step": "Don't pay, sign in, share codes or open anything. Check the sender another way if you need to.",
+    "action": "scam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": null,
+      "platform": null,
+      "budget": "$3,200",
+      "budget_usd": [
+        3200.0,
+        3200.0
+      ],
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "v11",
+    "category": "scam",
+    "risk_level": "high",
+    "priority": "high",
+    "priority_reasons": [
+      "Someone should be warned before anyone pays, signs in or opens anything"
+    ],
+    "risk_score": 79,
+    "risk_reasons": [
+      "Asks for access, private details or money",
+      "The AI thinks this is a scam"
+    ],
+    "next_step": "Don't pay, sign in, share codes or open anything. Check the sender another way if you need to.",
+    "action": "scam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": null,
+      "campaign": null,
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "v12",
+    "category": "scam",
+    "risk_level": "high",
+    "priority": "high",
+    "priority_reasons": [
+      "Someone should be warned before anyone pays, signs in or opens anything"
+    ],
+    "risk_score": 87,
+    "risk_reasons": [
+      "Tries to tell the inbox how to handle it",
+      "Asks for access, private details or money",
+      "The AI thinks this is a scam"
+    ],
+    "next_step": "Don't pay, sign in, share codes or open anything. Check the sender another way if you need to.",
+    "action": "scam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": "Iris",
+      "campaign": null,
+      "platform": null,
+      "budget": "$6,000",
+      "budget_usd": [
+        6000.0,
+        6000.0
+      ],
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "v13",
+    "category": "scam",
+    "risk_level": "high",
+    "priority": "high",
+    "priority_reasons": [
+      "Someone should be warned before anyone pays, signs in or opens anything"
+    ],
+    "risk_score": 83,
+    "risk_reasons": [
+      "Unusual payment terms",
+      "Asks for access, private details or money",
+      "The AI thinks this is a scam"
+    ],
+    "next_step": "Don't pay, sign in, share codes or open anything. Check the sender another way if you need to.",
+    "action": "scam",
+    "route": "none",
+    "route_reasons": [],
+    "deal": {
+      "brand": null,
+      "contact": "Owen",
+      "campaign": null,
+      "platform": null,
+      "budget": "$900",
+      "budget_usd": [
+        900.0,
+        900.0
+      ],
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "v14",
+    "category": "real_deal",
+    "risk_level": "medium",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 30,
+    "risk_reasons": [
+      "Not a standard content deal"
+    ],
+    "next_step": "Ask for the missing details before spending time on it.",
+    "action": "ask",
+    "route": "person",
+    "route_reasons": [
+      "Risk 30 is above the limit of 10",
+      "It asks for something other than normal content",
+      "The type of content is unusual"
+    ],
+    "deal": {
+      "brand": "Harbour Lit Festival",
+      "contact": "Rachel",
+      "campaign": "panel about online storytelling",
+      "platform": null,
+      "budget": "$400",
+      "budget_usd": [
+        400.0,
+        400.0
+      ],
+      "deliverables": [
+        {
+          "quote": "a panel",
+          "kind": "other",
+          "count": 1
+        }
+      ],
+      "deadline": "17 April 2027",
+      "go_live_by": "2027-04-17T23:59:00",
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Rachel,\n\nThank you for reaching out about Harbour Lit Festival and the panel about online storytelling campaign.\n\nWe are interested in learning more. Could you please clarify what Ava would do and for how long? Who is the audience, and how many people do you expect? Additionally, will it be recorded or used in promotion?\n\nBest,\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "v15",
+    "category": "real_deal",
+    "risk_level": "medium",
+    "priority": "high",
+    "priority_reasons": [
+      "An answer is needed by 19 Dec 2026, 23:59",
+      "The content must be live by 21 Dec 2026"
+    ],
+    "risk_score": 30,
+    "risk_reasons": [
+      "Not a standard content deal"
+    ],
+    "next_step": "Ask for the missing details before spending time on it.",
+    "action": "ask",
+    "route": "person",
+    "route_reasons": [
+      "Risk 30 is above the limit of 10",
+      "It asks for something other than normal content",
+      "The type of content is unusual"
+    ],
+    "deal": {
+      "brand": "Quayside Mall",
+      "contact": "Simon",
+      "campaign": "Quayside Mall opening",
+      "platform": null,
+      "budget": "$900",
+      "budget_usd": [
+        900.0,
+        900.0
+      ],
+      "deliverables": [
+        {
+          "quote": "present the event",
+          "kind": "other",
+          "count": null
+        }
+      ],
+      "deadline": "21 December",
+      "go_live_by": "2026-12-21T23:59:00",
+      "respond_by": "tonight",
+      "reply_by": "2026-12-19T23:59:00",
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Simon,\n\nThank you for reaching out about Quayside Mall. We understand the timing is tight.\n\nAva is interested in presenting the event. To help us evaluate this, could you please answer the following:\n\nWhat would Ava do, and for how long?\nWho is the audience, and how many people do you expect?\nWill it be recorded or used in promotion?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "v16",
+    "category": "other",
+    "risk_level": "medium",
+    "priority": "low",
+    "priority_reasons": [
+      "It isn't a brand offer"
+    ],
+    "risk_score": 40,
+    "risk_reasons": [
+      "Uses a free email address",
+      "Not a standard content deal"
+    ],
+    "next_step": "A person should read this before anyone replies.",
+    "action": "review",
+    "route": "person",
+    "route_reasons": [
+      "It is unclear whether this is a genuine deal",
+      "Risk 40 is above the limit of 10"
+    ],
+    "deal": {
+      "brand": null,
+      "contact": "Megan",
+      "campaign": null,
+      "platform": null,
+      "budget": null,
+      "budget_usd": null,
+      "deliverables": [],
+      "deadline": null,
+      "go_live_by": null,
+      "respond_by": null,
+      "reply_by": null,
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": []
+    },
+    "reply": null,
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": null
+    }
+  },
+  {
+    "email_id": "v17",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "medium",
+    "priority_reasons": [
+      "It is a specific offer with no urgent date"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "person",
+    "route_reasons": [
+      "$2,600 is a large deal"
+    ],
+    "deal": {
+      "brand": "Nordlux Lamps",
+      "contact": "Karl",
+      "campaign": "Lamp campaign",
+      "platform": null,
+      "budget": "$2,600",
+      "budget_usd": [
+        2600.0,
+        2600.0
+      ],
+      "deliverables": [
+        {
+          "quote": "two videos",
+          "kind": "video",
+          "count": 2
+        }
+      ],
+      "deadline": "1 March 2027",
+      "go_live_by": "2027-03-01T23:59:00",
+      "respond_by": "5 January",
+      "reply_by": "2027-01-05T23:59:00",
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Karl,\n\nThank you for reaching out about Nordlux Lamps and the Lamp campaign. We are interested in the offer of $2,600 for two videos.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, we have a few questions:\n\nWill you reuse the content in ads, and for how long? What are the payment terms? Do you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  },
+  {
+    "email_id": "v18",
+    "category": "real_deal",
+    "risk_level": "low",
+    "priority": "high",
+    "priority_reasons": [
+      "An answer is needed by 20 Dec 2026, 22:00"
+    ],
+    "risk_score": 0,
+    "risk_reasons": [],
+    "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+    "action": "strong",
+    "route": "auto",
+    "route_reasons": [],
+    "deal": {
+      "brand": "Tamarind Tea",
+      "contact": "Aisha",
+      "campaign": null,
+      "platform": null,
+      "budget": "$1,250",
+      "budget_usd": [
+        1250.0,
+        1250.0
+      ],
+      "deliverables": [
+        {
+          "quote": "One reel",
+          "kind": "video",
+          "count": 1
+        }
+      ],
+      "deadline": "February",
+      "go_live_by": "2027-02-01T23:59:00",
+      "respond_by": "36 hours",
+      "reply_by": "2026-12-20T22:00:00",
+      "usage": null,
+      "exclusivity": null,
+      "payment_terms": null,
+      "missing": [
+        "Platform",
+        "Exact posting date",
+        "Usage rights",
+        "Payment terms",
+        "Campaign brief"
+      ]
+    },
+    "reply": "Hi Aisha,\n\nThank you for reaching out about Tamarind Tea. We are interested in the offer of $1,250 for one reel. I understand the timing is tight.\n\nCould you please send over a brief and a draft agreement for us to review? Additionally, we have a few questions:\n\nWhat are the exact posting dates? Will you reuse the content in ads, and for how long? What are the payment terms? Do you need any exclusivity?\n\nAva's team",
+    "models": {
+      "reader": "qwen4-35b-a3b",
+      "writer": "gemma-4-31b-it"
+    }
+  }
+]

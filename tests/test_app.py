@@ -1,0 +1,126 @@
+"""Drives the real app offline: deliver, hold, edit, approve and close."""
+
+import json
+import time
+
+import pytest
+
+pytest.importorskip("streamlit")
+from streamlit.testing.v1 import AppTest  # noqa: E402
+
+from src.models import ROOT  # noqa: E402
+
+
+def labels(a):
+    return [b.label for b in a.button]
+
+
+def until(a, ready, seconds=15):
+    end = time.time() + seconds
+    while time.time() < end:
+        a.run()
+        assert not a.exception, [e.value for e in a.exception]
+        if ready(a):
+            return a
+        time.sleep(0.2)
+    raise AssertionError(f"Timed out. Buttons: {labels(a)}")
+
+
+def click(a, label):
+    next(b for b in a.button if b.label == label).click()
+    a.run()
+    assert not a.exception, [e.value for e in a.exception]
+
+
+def deliver(a, id):
+    a.selectbox(key="pick").select(next(o for o in a.selectbox(key="pick").options if o.startswith(id + ":")))
+    click(a, "Deliver sample")
+
+
+@pytest.fixture
+def app(monkeypatch):
+    import streamlit as st
+
+    monkeypatch.delenv("ADAPTION_API_KEY", raising=False)
+    st.cache_resource.clear()
+    a = AppTest.from_file(str(ROOT / "app.py"), default_timeout=30).run()
+    assert not a.exception, [e.value for e in a.exception]
+    click(a, "Open the inbox")  # from the home page
+    return a
+
+
+def test_hold_edit_and_approve(app):
+    assert not app.exception
+    deliver(app, "c01")
+    until(app, lambda a: "Hold for my approval" in labels(a))
+    click(app, "Hold for my approval")
+    until(app, lambda a: "Approve and send" in labels(a))
+    box = next(t for t in app.text_area if t.label == "Your reply")
+    good = box.value
+    box.set_value(good + "\nWe accept.")
+    app.run()
+    assert any("commits" in e.value for e in app.error)
+    assert next(b for b in app.button if b.label == "Approve and send").disabled
+    next(t for t in app.text_area if t.label == "Your reply").set_value(good)
+    app.run()
+    click(app, "Approve and send")
+    until(app, lambda a: any("Replied" in x for x in labels(a)))
+
+
+def test_unfinished_reply_survives_a_page_change(app):
+    deliver(app, "r02")
+    until(app, lambda a: "Close without replying" in labels(a))
+    next(t for t in app.text_area if t.label == "Your reply").set_value("Half a reply")
+    for page in ("Analytics", "How to use", "Home", "Inbox"):
+        click(app, page)
+    assert next(t for t in app.text_area if t.label == "Your reply").value == "Half a reply"
+
+
+def test_review_email_can_be_closed(app):
+    deliver(app, "r02")
+    until(app, lambda a: "Close without replying" in labels(a))
+    click(app, "Close without replying")
+    until(app, lambda a: any("Closed" in x for x in labels(a)))
+
+
+def test_scam_gets_a_warning_and_urgent_mail_comes_first(app):
+    deliver(app, "E003")
+    until(app, lambda a: any("UrbanStyle" in x or "Potential Fashion" in x for x in labels(a)))
+    deliver(app, "E007")
+    until(app, lambda a: any("Congratulations" in x for x in labels(a)))
+    mail = [x for x in labels(app) if "priority" in x]
+    assert "High priority" in mail[0] and "Suspected scam" in mail[0] and "Congratulations" in mail[0]
+    click(app, mail[0])
+    until(app, lambda a: "Checked, close it" in labels(a))
+    click(app, "Checked, close it")
+    until(app, lambda a: any("Closed" in x for x in labels(a)))
+
+
+def test_analytics_counts_only_what_a_person_approved():
+    from ui.analytics import RANGES, collect, new_chart, total_chart
+
+    now = 1_800_000_000
+
+    def row(id, category, status, age, replied=None):
+        r = {
+            "email": {"sender": "A <a@b.example>", "subject": "Hi"},
+            "triage": {"category": category},
+            "risk": {"score": 0},
+        }
+        return {"id": id, "received": now - age, "replied_at": replied, "status": status, "result": json.dumps(r)}
+
+    rows = [
+        row("a", "real_deal", "sent", 5, now),
+        row("b", "real_deal", "sent", 5, now),
+        row("c", "spam", "closed", 600),
+        row("d", "spam", "sent", 5, now),
+        row("old", "spam", "closed", 90 * 86400),
+    ]
+    for span in RANGES:
+        mail, data = collect(rows, {"a", "d"}, span, now)
+        assert len(mail) == 4 and data["Time"].is_unique
+        assert (data["Received"].sum(), data["Approved"].sum(), data["Spam"].sum()) == (4, 2, 2)
+        total_chart(data).to_dict()
+        bars = new_chart(data)
+        bars.to_dict()
+        assert bars.data["Count"].sum() == 4

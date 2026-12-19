@@ -1,0 +1,5 @@
+adaption>=0.21,<0.22
+pydantic>=2
+pytest
+streamlit>=1.50
+dnspython>=2.6,<3

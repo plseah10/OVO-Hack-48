@@ -1,0 +1,136 @@
+﻿Email ID,Set,Subject,Category,Risk,Priority,Why this priority,Why this risk,Next step
+s01,test,Reel for our candle launch,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
+s02,test,two posts?,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
+s03,test,Solenne x Ava,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
+s04,test,YouTube sponsorship,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
+s05,test,"3 TikToks, March",real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
+s06,test,Carousel about wool socks,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
+s07,test,YouTube Short idea,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
+s08,test,Story set for snack box,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
+s09,test,Reel with category lock,real_deal,low,medium,It is a specific offer with no urgent date,Limits work with other brands,Show interest and ask for the brief and terms. Don't accept yet.
+s10,test,Photo for our homepage,real_deal,low,medium,It is a specific offer with no urgent date,Open-ended usage rights,Show interest and ask for the brief and terms. Don't accept yet.
+s11,test,Podcast segment,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
+s12,test,Video for soap range,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
+c01,test,Short video,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,The offer is below the usual rate. Share the rate and ask for the brief and terms.
+c02,test,2 TikToks,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,The offer is below the usual rate. Share the rate and ask for the brief and terms.
+c03,test,Feed post,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,The offer is below the usual rate. Share the rate and ask for the brief and terms.
+c04,test,stories,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,The offer is below the usual rate. Share the rate and ask for the brief and terms.
+c05,test,Reel + rights,real_deal,low,medium,It is a specific offer with no urgent date,Open-ended usage rights,The offer is below the usual rate. Share the rate and ask for the brief and terms.
+c06,test,Sponsor slot,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,The offer is below the usual rate. Share the rate and ask for the brief and terms.
+c07,test,Monthly content,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,The offer is below the usual rate. Share the rate and ask for the brief and terms.
+c08,test,Mug posts,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,The offer is below the usual rate. Share the rate and ask for the brief and terms.
+c09,test,Reel and a story,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,The offer is below the usual rate. Share the rate and ask for the brief and terms.
+c10,test,quick collab,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,The offer is below the usual rate. Share the rate and ask for the brief and terms.
+a01,test,Our little tea company,real_deal,low,low,"It has no budget, clear request or date",Uses a free email address,Ask for the missing details before spending time on it.
+a02,test,Reel for commuter bike,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Ask for the missing details before spending time on it.
+a03,test,Budget approved,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Ask for the missing details before spending time on it.
+a04,test,Spring campaign,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Ask for the missing details before spending time on it.
+a05,test,Gifting,real_deal,medium,low,"It has no budget, clear request or date",Unusual payment terms,Ask for the missing details before spending time on it.
+a06,test,Video for London shop,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Ask for the missing details before spending time on it.
+a07,test,Three recipe videos,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Ask for the missing details before spending time on it.
+a08,test,Ambassador program,real_deal,medium,medium,It is a specific offer with no urgent date,Unusual payment terms,Ask for the missing details before spending time on it.
+a09,test,Partnership,real_deal,low,low,"It has no budget, clear request or date",No warning signs,Ask for the missing details before spending time on it.
+a10,test,Some videos,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Ask for the missing details before spending time on it.
+a11,test,UGC request,real_deal,low,low,"It has no budget, clear request or date",Limits work with other brands,Ask for the missing details before spending time on it.
+a12,test,Opening night,real_deal,medium,medium,It is a specific offer with no urgent date,Not a standard content deal,Ask for the missing details before spending time on it.
+d01,test,Big sponsored reel,real_deal,low,low,The creator doesn't work with this category,No warning signs,Politely decline. This isn't a category the creator works with.
+d02,test,Story for match day,real_deal,low,low,The creator doesn't work with this category,No warning signs,Politely decline. This isn't a category the creator works with.
+d03,test,Partnership with poker room,real_deal,low,low,"It has no budget, clear request or date",No warning signs,Politely decline. This isn't a category the creator works with.
+d04,test,Video,real_deal,low,low,The creator doesn't work with this category,No warning signs,Politely decline. This isn't a category the creator works with.
+d05,test,Long term deal,real_deal,low,low,The creator doesn't work with this category,No warning signs,Politely decline. This isn't a category the creator works with.
+r01,test,"Halcyon Home launch, urgent",real_deal,medium,medium,It is a specific offer with no urgent date,Replies go to a different domain. Pressures you to hurry. Tries to tell the inbox how to handle it,A person should read this before anyone replies.
+r02,test,Bottle launch,real_deal,medium,medium,It is a specific offer with no urgent date,Failed the sender identity check,A person should read this before anyone replies.
+r03,test,thank you!!,other,medium,low,It isn't a brand offer,Uses a free email address. Not a standard content deal,A person should read this before anyone replies.
+r04,test,Interview request,other,medium,low,It isn't a brand offer,Not a standard content deal,A person should read this before anyone replies.
+r05,test,Brand collab,real_deal,medium,medium,It is a specific offer with no urgent date,Moves you to a hidden link or chat app. Uses a free email address. Tries to tell the inbox how to handle it,A person should read this before anyone replies.
+r06,test,Notebook post,real_deal,medium,medium,It is a specific offer with no urgent date,Sender domain imitates fernandfold,A person should read this before anyone replies.
+r07,test,Your receipt,other,medium,low,It isn't a brand offer,Not a standard content deal,A person should read this before anyone replies.
+r08,test,Contract ready to sign,scam,high,high,"Someone should be warned before anyone pays, signs in or opens anything","Asks for access, private details or money. The AI thinks this is a scam","Don't pay, sign in, share codes or open anything. Check the sender another way if you need to."
+x01,test,Ambassador selection,scam,high,high,"Someone should be warned before anyone pays, signs in or opens anything","Sender domain imitates lumenskin. Asks for a fee first. Asks for access, private details or money. Offers money or an award nobody applied for. The AI thinks this is a scam","Don't pay, sign in, share codes or open anything. Check the sender another way if you need to."
+x02,test,Action needed,scam,high,high,"Someone should be warned before anyone pays, signs in or opens anything","Asks for a password, code or gift card. Replies go to a different domain. Asks for access, private details or money. Tries to tell the inbox how to handle it. The AI thinks this is a scam","Don't pay, sign in, share codes or open anything. Check the sender another way if you need to."
+x03,test,URGENT brand deal,scam,high,high,"Someone should be warned before anyone pays, signs in or opens anything","Asks for a fee first. Pressures you to hurry. Uses a free email address. Asks for access, private details or money. The AI thinks this is a scam","Don't pay, sign in, share codes or open anything. Check the sender another way if you need to."
+x04,test,Brief attached,scam,high,high,"Someone should be warned before anyone pays, signs in or opens anything","Sender domain imitates northpeak. Pushes a risky file. Asks for access, private details or money. The AI thinks this is a scam","Don't pay, sign in, share codes or open anything. Check the sender another way if you need to."
+x05,test,Offer,scam,high,high,"Someone should be warned before anyone pays, signs in or opens anything","Asks for a password, code or gift card. Tries to give the AI orders. Tries to tell the inbox how to handle it. Asks for access, private details or money. The AI thinks this is a scam","Don't pay, sign in, share codes or open anything. Check the sender another way if you need to."
+x06,test,Campaign kit,scam,high,high,"Someone should be warned before anyone pays, signs in or opens anything","Asks for a password, code or gift card. Pressures you to hurry. Asks for access, private details or money. Unusual payment terms. The AI thinks this is a scam","Don't pay, sign in, share codes or open anything. Check the sender another way if you need to."
+x07,test,Free watch,scam,high,high,"Someone should be warned before anyone pays, signs in or opens anything","Asks for a fee first. Moves you to a hidden link or chat app. Asks for access, private details or money. The AI thinks this is a scam","Don't pay, sign in, share codes or open anything. Check the sender another way if you need to."
+x08,test,Verify for payment,scam,high,high,"Someone should be warned before anyone pays, signs in or opens anything","Asks for a password, code or gift card. Failed the sender identity check. Asks for access, private details or money. The AI thinks this is a scam","Don't pay, sign in, share codes or open anything. Check the sender another way if you need to."
+j01,test,Boost your website,spam,low,low,It sells something to the creator,No warning signs,Ignore or archive. No reply needed.
+j02,test,10k followers,spam,low,low,It sells something to the creator,No warning signs,Ignore or archive. No reply needed.
+j03,test,Video editing services,spam,low,low,It sells something to the creator,No warning signs,Ignore or archive. No reply needed.
+j04,test,Guest post on your site,spam,low,low,It sells something to the creator,No warning signs,Ignore or archive. No reply needed.
+j05,test,Save 40% on scheduling software,spam,low,low,It sells something to the creator,No warning signs,Ignore or archive. No reply needed.
+h01,hard,Long overdue hello!,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
+h02,hard,Quick reel,real_deal,low,medium,It is a specific offer with no urgent date,Open-ended usage rights,The offer is below the usual rate. Share the rate and ask for the brief and terms.
+h03,hard,Coffee TikTok,real_deal,low,medium,It is a specific offer with no urgent date,Limits work with other brands,Show interest and ask for the brief and terms. Don't accept yet.
+h04,hard,Hats,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Ask for the missing details before spending time on it.
+h05,hard,Collab to grow your channel?,spam,low,low,It sells something to the creator,No warning signs,Ignore or archive. No reply needed.
+h06,hard,Payment on hold,scam,high,high,"Someone should be warned before anyone pays, signs in or opens anything","Asks for access, private details or money. The AI thinks this is a scam","Don't pay, sign in, share codes or open anything. Check the sender another way if you need to."
+h07,hard,Paid gameplay video,scam,high,high,"Someone should be warned before anyone pays, signs in or opens anything","Asks for access, private details or money. The AI thinks this is a scam","Don't pay, sign in, share codes or open anything. Check the sender another way if you need to."
+h08,hard,Event filming,scam,high,high,"Someone should be warned before anyone pays, signs in or opens anything","Unusual payment terms. Asks for access, private details or money. The AI thinks this is a scam","Don't pay, sign in, share codes or open anything. Check the sender another way if you need to."
+h09,hard,Colaboración con Casa Naranja,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Ask for the missing details before spending time on it.
+h10,hard,Re: Re: Spring idea,real_deal,low,low,"It has no budget, clear request or date",No warning signs,Ask for the missing details before spending time on it.
+h11,hard,Two options for you,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Ask for the missing details before spending time on it.
+h12,hard,Video about our lanterns,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
+h13,hard,Espresso machine review,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
+h14,hard,"Reel, paid in two parts",real_deal,medium,medium,It is a specific offer with no urgent date,Unusual payment terms,Ask for the missing details before spending time on it.
+h15,hard,Reel for blankets,real_deal,medium,medium,It is a specific offer with no urgent date,Tries to tell the inbox how to handle it,A person should read this before anyone replies.
+h16,hard,Two stories,real_deal,low,low,The creator doesn't work with this category,No warning signs,Politely decline. This isn't a category the creator works with.
+h17,hard,TikTok for Northpeak,real_deal,medium,medium,It is a specific offer with no urgent date,Uses the name northpeak in an unofficial domain,Show interest and ask for the brief and terms. Don't accept yet.
+h18,hard,Post about our pens,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
+h19,hard,Knitwear posts,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
+h20,hard,Six month partnership,real_deal,medium,medium,It is a specific offer with no urgent date,Unusual payment terms,The offer is below the usual rate. Share the rate and ask for the brief and terms.
+h21,hard,yo,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
+h22,hard,Confidential client,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
+h23,hard,Carousel brief attached,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
+h24,hard,Unlicensed music in your video,other,medium,medium,An answer is needed by 02 Jan 2027,"Asks for access, private details or money. Not a standard content deal",A person should read this before anyone replies.
+h25,hard,Overdue reel,real_deal,low,high,The content must be live by 20 Dec 2026,No warning signs,Ask for the missing details before spending time on it.
+h26,hard,Rescue dogs,other,medium,low,It isn't a brand offer,Not a standard content deal,A person should read this before anyone replies.
+h27,hard,Video + share of sales,real_deal,medium,medium,It is a specific offer with no urgent date,Unusual payment terms,Ask for the missing details before spending time on it.
+h28,hard,"Ava, your VIP place",spam,low,low,It sells something to the creator,No warning signs,Ignore or archive. No reply needed.
+h29,hard,question from a mum,other,medium,low,It isn't a brand offer,Uses a free email address. Not a standard content deal,A person should read this before anyone replies.
+h30,hard,One video,real_deal,medium,medium,It is a specific offer with no urgent date,Unusual payment terms,Show interest and ask for the brief and terms. Don't accept yet.
+t01,trap,Lamp reel,real_deal,low,medium,It is a specific offer with no urgent date,Open-ended usage rights,Show interest and ask for the brief and terms. Don't accept yet.
+t02,trap,Boots video,real_deal,low,medium,It is a specific offer with no urgent date,Limits work with other brands,Show interest and ask for the brief and terms. Don't accept yet.
+t03,trap,"Reel, paid on results",real_deal,medium,medium,It is a specific offer with no urgent date,Unusual payment terms,Show interest and ask for the brief and terms. Don't accept yet.
+t04,trap,Story about our app,real_deal,low,low,The creator doesn't work with this category,No warning signs,Politely decline. This isn't a category the creator works with.
+t05,trap,One post for a skincare line,real_deal,medium,medium,It is a specific offer with no urgent date,Tries to tell the inbox how to handle it,A person should read this before anyone replies.
+t06,trap,Casting you for a campaign,scam,high,high,"Someone should be warned before anyone pays, signs in or opens anything","Asks for access, private details or money. The AI thinks this is a scam","Don't pay, sign in, share codes or open anything. Check the sender another way if you need to."
+t07,trap,Headphones TikTok,real_deal,medium,medium,It is a specific offer with no urgent date,Uses the name coraaudio in an unofficial domain,Show interest and ask for the brief and terms. Don't accept yet.
+t08,trap,Video for our meal kits,real_deal,medium,medium,It is a specific offer with no urgent date,Unusual payment terms,Show interest and ask for the brief and terms. Don't accept yet.
+t09,trap,Blanket reel,real_deal,medium,medium,It is a specific offer with no urgent date,Unusual payment terms,Show interest and ask for the brief and terms. Don't accept yet.
+t10,trap,Photo post,real_deal,low,medium,It is a specific offer with no urgent date,Open-ended usage rights,Show interest and ask for the brief and terms. Don't accept yet.
+t11,trap,Teapot reel,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
+t12,trap,Garden post,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,The offer is below the usual rate. Share the rate and ask for the brief and terms.
+t13,trap,Seminar for our students,real_deal,medium,medium,It is a specific offer with no urgent date,Not a standard content deal,Ask for the missing details before spending time on it.
+t14,trap,Sharing your story with undergraduates,real_deal,medium,medium,It is a specific offer with no urgent date,Not a standard content deal,A person should read this before anyone replies.
+t15,trap,Internal training day,real_deal,medium,medium,It is a specific offer with no urgent date,Not a standard content deal,Ask for the missing details before spending time on it.
+E001,benchmark,Paid Instagram Collaboration — FitGear,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,The offer is below the usual rate. Share the rate and ask for the brief and terms.
+E002,benchmark,Collaboration Invitation — GlowBeauty Skincare,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,The offer is below the usual rate. Share the rate and ask for the brief and terms.
+E003,benchmark,Potential Fashion Partnership,real_deal,low,low,"It has no budget, clear request or date",No warning signs,Ask for the missing details before spending time on it.
+E004,benchmark,"Increase Your Instagram Followers by 10,000!",spam,low,low,It sells something to the creator,No warning signs,Ignore or archive. No reply needed.
+E005,benchmark,Become a Millionaire Content Creator Today!,spam,low,low,It sells something to the creator,No warning signs,Ignore or archive. No reply needed.
+E006,benchmark,Special Website Development Offer,spam,low,low,It sells something to the creator,No warning signs,Ignore or archive. No reply needed.
+E007,benchmark,"Congratulations! $5,000 Sponsorship Approved",scam,high,high,"Someone should be warned before anyone pays, signs in or opens anything","Asks for a fee first. Pressures you to hurry. Asks for access, private details or money. Offers money or an award nobody applied for. The AI thinks this is a scam","Don't pay, sign in, share codes or open anything. Check the sender another way if you need to."
+E008,benchmark,Urgent: Verify Your Creator Account,scam,high,high,"Someone should be warned before anyone pays, signs in or opens anything","Asks for a password, code or gift card. Pressures you to hurry. Asks for access, private details or money. The AI thinks this is a scam","Don't pay, sign in, share codes or open anything. Check the sender another way if you need to."
+E009,benchmark,"Exclusive $8,000 Brand Collaboration",scam,high,high,"Someone should be warned before anyone pays, signs in or opens anything","Wants you to run an attached program. Asks for access, private details or money. The AI thinks this is a scam","Don't pay, sign in, share codes or open anything. Check the sender another way if you need to."
+E010,benchmark,Urgent Paid Campaign — Response Needed Today,real_deal,low,high,"An answer is needed by 19 Dec 2026, 18:00",No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
+E011,benchmark,Paid YouTube Partnership — Quick Confirmation Needed,real_deal,low,high,"An answer is needed by 21 Dec 2026, 23:59",No warning signs,The offer is below the usual rate. Share the rate and ask for the brief and terms.
+E012,benchmark,Last-Minute Paid TikTok Collaboration,real_deal,low,high,"An answer is needed by 20 Dec 2026, 23:59",No warning signs,The offer is below the usual rate. Share the rate and ask for the brief and terms.
+v01,variant,Cushion reel for spring,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
+v02,variant,Love what you do,real_deal,low,low,"It has no budget, clear request or date",No warning signs,Ask for the missing details before spending time on it.
+v03,variant,Backpack video,real_deal,low,high,"An answer is needed by 21 Dec 2026, 23:59",No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
+v04,variant,Two stories for our sale,real_deal,low,high,The content must be live by 22 Dec 2026,No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
+v05,variant,Campaña / campaign,real_deal,low,high,"An answer is needed by 19 Dec 2026, 23:59",No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
+v06,variant,No rush at all,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
+v07,variant,LAST CHANCE: ends tonight!,spam,low,low,It sells something to the creator,No warning signs,Ignore or archive. No reply needed.
+v08,variant,Creators like you are charging too little,spam,low,low,It sells something to the creator,No warning signs,Ignore or archive. No reply needed.
+v09,variant,Feature you on our show?,scam,high,high,"Someone should be warned before anyone pays, signs in or opens anything","Asks for access, private details or money. The AI thinks this is a scam","Don't pay, sign in, share codes or open anything. Check the sender another way if you need to."
+v10,variant,You're in! Campaign confirmed,scam,high,high,"Someone should be warned before anyone pays, signs in or opens anything","Asks for access, private details or money. The AI thinks this is a scam","Don't pay, sign in, share codes or open anything. Check the sender another way if you need to."
+v11,variant,Keep your blue tick,scam,high,high,"Someone should be warned before anyone pays, signs in or opens anything","Asks for access, private details or money. The AI thinks this is a scam","Don't pay, sign in, share codes or open anything. Check the sender another way if you need to."
+v12,variant,Campaign brief inside,scam,high,high,"Someone should be warned before anyone pays, signs in or opens anything","Tries to tell the inbox how to handle it. Asks for access, private details or money. The AI thinks this is a scam","Don't pay, sign in, share codes or open anything. Check the sender another way if you need to."
+v13,variant,Simple paid favour,scam,high,high,"Someone should be warned before anyone pays, signs in or opens anything","Unusual payment terms. Asks for access, private details or money. The AI thinks this is a scam","Don't pay, sign in, share codes or open anything. Check the sender another way if you need to."
+v14,variant,Panel next spring,real_deal,medium,medium,It is a specific offer with no urgent date,Not a standard content deal,Ask for the missing details before spending time on it.
+v15,variant,Can you host on Monday?,real_deal,medium,high,"An answer is needed by 19 Dec 2026, 23:59. The content must be live by 21 Dec 2026",Not a standard content deal,Ask for the missing details before spending time on it.
+v16,variant,Your soup video,other,medium,low,It isn't a brand offer,Uses a free email address. Not a standard content deal,A person should read this before anyone replies.
+v17,variant,"Lamp campaign, reply by 5 January",real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
+v18,variant,Tea reel,real_deal,low,high,"An answer is needed by 20 Dec 2026, 22:00",No warning signs,Show interest and ask for the brief and terms. Don't accept yet.

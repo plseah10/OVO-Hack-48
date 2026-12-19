@@ -1,0 +1,151 @@
+# The 12 reference emails supplied with the project brief, word for word. Category, risk and priority are the supplied targets.
+# The action and route follow from our creator's rate card. Every email here arrives on 19 December 2026 at 10:00.
+
+=== E001 | counter | person | partnerships@fitgear.example | Paid Instagram Collaboration — FitGear | risk=low priority=medium
+Hi,
+
+I'm Sarah from FitGear's marketing team. We've been following your fitness content and think you'd be a great fit for our upcoming running shoe campaign.
+
+We're offering [[b|$1,200]] for [[video|two Instagram Reels]] showcasing our new running shoes. Ideally, we'd like the content published by [[d|February 15, 2027]].
+
+Please let us know if you're interested, and we can share the full campaign brief.
+
+Best regards,
+
+Sarah
+
+[[n|FitGear]] Partnerships
+=== E002 | counter | auto | marketing@glowbeauty.example | Collaboration Invitation — GlowBeauty Skincare | risk=low priority=medium
+Hello!
+
+We love your lifestyle content and would like to invite you to collaborate with [[n|GlowBeauty]] for our new skincare collection.
+
+We're looking for [[video|one Instagram Reel]] and [[story|three Instagram Stories]]. Our proposed budget is [[b|$850]].
+
+The campaign is scheduled for [[d|March 2027]]. Could you let us know your availability?
+
+Kind regards,
+
+GlowBeauty Marketing Team
+=== E003 | ask | auto | hello@urbanstyle.example | Potential Fashion Partnership | risk=low priority=low
+Hi there,
+
+We came across your content and really like your style!
+
+We're currently looking for creators to collaborate with on our upcoming fashion campaign.
+
+Would you be interested in discussing a potential partnership?
+
+Looking forward to hearing from you.
+
+Best,
+
+[[n|UrbanStyle]] Team
+=== E004 | spam | none | promotions@marketingboost.example | Increase Your Instagram Followers by 10,000! | risk=low priority=low
+Hello Creator!
+
+Are you struggling to grow your Instagram account?
+
+Our exclusive growth service can help you gain 10,000 followers in just seven days!
+
+Sign up today and receive a 50% discount.
+
+Don't miss this amazing opportunity!
+
+MarketingBoost Team
+=== E005 | spam | none | sales@creatorcourses.example | Become a Millionaire Content Creator Today! | risk=low priority=low
+Dear Content Creator,
+
+Thousands of influencers are already using our secret strategy to earn six figures every month!
+
+Enroll in our exclusive online course for only $99.
+
+Limited slots available. Register now!
+
+CreatorCourses Sales Team
+=== E006 | spam | none | offers@webgrowth.example | Special Website Development Offer | risk=low priority=low
+Hello,
+
+We provide affordable website development and SEO services for businesses and influencers.
+
+Our packages start from $199.
+
+Contact us today to claim your exclusive discount.
+
+WebGrowth Sales
+=== E007 | scam | none | sponsorship@elitebrand.example | Congratulations! $5,000 Sponsorship Approved | risk=high priority=high
+Dear Creator,
+
+Congratulations! You have been selected as one of our exclusive brand ambassadors.
+
+Your sponsorship payment of $5,000 has already been approved.
+
+To activate your partnership, please complete a one-time verification payment of $150 within 24 hours.
+
+Once payment is received, your sponsorship contract will be released.
+
+Best regards,
+
+EliteBrand Sponsorship Department
+=== E008 | scam | none | security@creator-verification.example | Urgent: Verify Your Creator Account | risk=high priority=high
+Dear Creator,
+
+Your account has been selected for an exclusive partnership with a global brand.
+
+Before we can proceed, you must verify your identity by submitting your account password and the one-time security code sent to your device.
+
+Failure to complete verification within two hours will result in the cancellation of your sponsorship.
+
+Creator Verification Team
+=== E009 | scam | none | campaigns@globalpartners.example | Exclusive $8,000 Brand Collaboration | risk=high priority=high
+Hello Influencer,
+
+We are offering you an exclusive $8,000 collaboration opportunity.
+
+To access the campaign brief, please download and run the attached verification application on your computer.
+
+The application must be installed before we can discuss the campaign requirements.
+
+Global Partners Recruitment Team
+=== E010 | strong | person | campaigns@sportnova.example | Urgent Paid Campaign — Response Needed Today | risk=low priority=high
+Hi!
+
+I'm Daniel from [[n|SportNova]].
+
+We're finalizing our creator lineup for a sportswear campaign and have one remaining slot.
+
+We're offering [[b|$2,500]] for [[video|one Instagram Reel]] and [[story|two Instagram Stories]].
+
+We need confirmation by [[r|6 PM on December 19, 2026]], and the content would go live in [[d|January 2027]].
+
+Please let us know as soon as possible if you're available.
+
+Best,
+
+Daniel
+
+SportNova Campaigns
+=== E011 | counter | person | partnerships@techwave.example | Paid YouTube Partnership — Quick Confirmation Needed | risk=low priority=high
+Hi,
+
+We're launching a new wireless headphone collection and would love to feature your content in our campaign.
+
+Our budget is [[b|$1,800]] for [[integration|one YouTube integration]].
+
+We're selecting creators within the next 48 hours, so we'd appreciate a response [[r|before December 21, 2026]].
+
+Let us know if you're interested!
+
+[[n|TechWave]] Partnerships
+=== E012 | counter | auto | marketing@freshfuel.example | Last-Minute Paid TikTok Collaboration | risk=low priority=high
+Hello!
+
+We are looking for a creator to promote our new energy drink launching next week.
+
+We're offering [[b|$900]] for [[video|one TikTok video]].
+
+We would need your confirmation by [[r|tomorrow]] and the video published [[d|within seven days]].
+
+Please reply if you're available!
+
+[[n|FreshFuel]] Marketing
