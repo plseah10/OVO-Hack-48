@@ -6,7 +6,7 @@ import streamlit as st
 def show(creator, go):
     hold, large, risk = creator["hold_seconds"], creator["large_deal_usd"], creator["auto_reply_max_risk"]
     st.title("How to use Reply in five")
-    st.write("Try it with a made-up email first. Nothing is really sent.")
+    st.write("Try it with a made-up email first. Nothing is really sent unless you connect a real Gmail.")
     st.button("Open the inbox", type="primary", key="guide_inbox", on_click=go, args=("inbox",))
     st.space("small")
     st.html(f"""<ol class="steps">
@@ -43,5 +43,6 @@ def show(creator, go):
         )
     with st.expander("Can I connect my real inbox?"):
         st.write(
-            "Not in this version. The app uses a pretend Gmail on your computer, and its emails are cleared when the app restarts."
+            "Yes, a Gmail account. The README has the steps. Replies are then really sent, and auto-reply starts switched off. "
+            "Without that setup the app uses a pretend Gmail on your computer, and its emails are cleared when the app restarts."
         )

@@ -32,6 +32,35 @@ $env:ADAPTION_API_KEY = "your key"
 
 Without a key, the app uses simple offline rules and says so at the top. The tests need no key. On a Mac or Linux, use `.venv/bin/python` in place of `.venv\Scripts\python`, and `export ADAPTION_API_KEY="your key"`.
 
+### Connect a real Gmail (optional)
+
+Use a test account. In this mode replies are really sent.
+
+1. In [Google Cloud Console](https://console.cloud.google.com/), create a project, then enable the **Gmail API** under **APIs & Services > Library**.
+2. Open **Google Auth Platform** and set up the app. Choose **External**, leave it in **Testing**, and add the test Gmail address under **Audience > Test users**.
+3. Under **Clients**, create an OAuth client of type **Desktop app**. Download its JSON file and save it as `var/gmail_client.json`. Create the `var` folder if it isn't there.
+4. Sign in once. Google warns that the app isn't verified, which is expected for your own test project.
+
+```powershell
+.venv\Scripts\python -m scripts.connect_gmail
+```
+
+5. Start the app in Gmail mode:
+
+```powershell
+$env:MAILBOX = "gmail"
+.venv\Scripts\python -m streamlit run app.py
+```
+
+Send the test account an email from another address. It shows up in the Inbox page within seconds, plus the time the AI takes.
+
+- Only inbox mail that arrives after the first connection is read. The app marks it as read in Gmail.
+- Auto-reply starts switched off each time, so you approve every reply. Switch it on under **Rules** for the full automatic flow.
+- With an Adaption key set, the text of each new email is sent to Adaption.
+- Mail and replies are kept in `var/`, along with the sign-in. Git ignores that folder. Never share it.
+- While the Google project is in Testing, the sign-in expires after 7 days. Run step 4 again, then restart the app.
+- Run only one copy of the app at a time.
+
 ## What we shipped
 
 Built during the 36-hour hackathon:
@@ -154,5 +183,5 @@ This is the most realistic guide to how the app handles new mail. All four scams
 | The AI must quote the email for every detail | Invented prices and dates are dropped | A detail that is reworded is lost |
 | The writing model never sees the email | Hidden instructions can't reach the reply | Replies can miss an unusual term |
 | When unsure, ask a person | A wrong reply costs more than a slow one | Some safe emails wait |
-| A pretend Gmail, not a real one | No private mail is used, and anyone can run it | Real Gmail still has to be connected |
+| A pretend Gmail by default | No private mail is used, and anyone can run it | Real Gmail needs its own setup, and is off by default |
 | Adaption's hosted models, not a custom one | They did well on our first tests, so training had little to add | The app needs a key and an internet connection |

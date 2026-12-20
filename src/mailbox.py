@@ -1,4 +1,4 @@
-"""Mail client that speaks the Gmail REST API shape, limited to the local simulator."""
+"""Mail client that speaks the Gmail REST API shape, limited to the local simulator. src/gmail.py is the real one."""
 
 import base64
 import json
@@ -18,21 +18,28 @@ def unb64(text: str) -> bytes:
 
 
 class Mailbox:
+    me = "Ava's team <ava@creator.example>"
+    query = ""
+
     def __init__(self, base=LOCAL):
         if urlparse(base).hostname not in ("127.0.0.1", "localhost"):
-            raise ValueError("Only the local simulator is allowed. No real mailbox is connected.")
+            raise ValueError("Only the local simulator is allowed here. Use GmailBox for a real mailbox.")
         self.base = base
+
+    def _headers(self):
+        return {"Content-Type": "application/json"}
 
     def _call(self, path, body=None):
         data = None if body is None else json.dumps(body).encode()
-        req = Request(self.base + path, data=data, headers={"Content-Type": "application/json"})
+        req = Request(self.base + path, data=data, headers=self._headers())
         with urlopen(req, timeout=10) as r:
             return json.loads(r.read())
 
     def unread(self) -> list[str]:
         ids, token = [], None
         while True:
-            q = [("labelIds", "INBOX"), ("labelIds", "UNREAD")] + ([("pageToken", token)] if token else [])
+            q = [("labelIds", "INBOX"), ("labelIds", "UNREAD")] + ([("q", self.query)] if self.query else [])
+            q += [("pageToken", token)] if token else []
             page = self._call("/gmail/v1/users/me/messages?" + urlencode(q))
             ids += [m["id"] for m in page.get("messages", [])]
             token = page.get("nextPageToken")
@@ -48,7 +55,7 @@ class Mailbox:
 
     def send_reply(self, email, text) -> str:
         m = EmailMessage()
-        m["To"], m["From"] = email.sender, "Ava's team <ava@creator.example>"
+        m["To"], m["From"] = email.sender, self.me
         s = email.subject
         m["Subject"] = s if s.lower().startswith("re:") else "Re: " + s
         if email.message_id:

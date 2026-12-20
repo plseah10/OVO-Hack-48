@@ -61,6 +61,10 @@ class Desk:
         self.db.row_factory = sqlite3.Row
         self.run("""create table if not exists mail(id text primary key, thread text, received real, status text,
             send_at real, replied_at real, reply text, result text)""")
+        self.unreadable = set()  # ids of mail we could not open. It stays unread in the mailbox
+        # After a restart, a reply that was going out may or may not have gone, and the cancel window was lost.
+        self.run("update mail set status='failed' where status='sending'")
+        self.run("update mail set status='waiting' where status='queued'")
 
     def run(self, sql, args=()) -> int:
         with self.lock, self.db:
@@ -77,11 +81,17 @@ class Desk:
         """Work through new mail. Call from one thread only."""
         out = []
         for id in reversed(self.box.unread()):
+            if id in self.unreadable:
+                continue
             if not self.rows("id=?", (id,)):
                 received = self.now()
                 raw, thread, arrived = self.box.get(id)
                 seen = self.rows("thread=? and status in ('queued','sending','sent')", (thread,))
-                e = clean(raw, id, thread)
+                try:
+                    e = clean(raw, id, thread)
+                except Exception:  # real mail can be malformed, and one bad email must not block the rest
+                    self.unreadable.add(id)
+                    continue
                 e.received = datetime.fromtimestamp(arrived).isoformat()  # never "now": an email may wait unread
                 e.address = check_address(e.sender, self.box.knows)
                 r = process(e, self.creator, self.mode, bool(seen))

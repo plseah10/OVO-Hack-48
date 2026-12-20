@@ -1,6 +1,7 @@
 """The inbox app. Run: python -m streamlit run app.py
 
-It starts the pretend Gmail inside this process. Nothing is ever really sent.
+It starts the pretend Gmail inside this process, and nothing is really sent.
+With MAILBOX=gmail it uses the Gmail account from scripts/connect_gmail.py instead, and replies are real.
 """
 
 import html
@@ -14,6 +15,7 @@ import streamlit as st
 
 from scripts.fake_gmail import make_server
 from src.dataset import SETS, load, to_raw
+from src.gmail import GmailBox
 from src.mailbox import Mailbox
 from src.models import ROOT, Result, load_creator
 from src.pipeline import Desk
@@ -48,27 +50,37 @@ st.logo(LOGO, size="large")
 
 
 class Office:
-    """One pretend inbox, one desk and one background worker for the whole app."""
+    """One inbox, one desk and one background worker for the whole app."""
 
     def __init__(self):
-        self.server = make_server(0)
-        threading.Thread(target=self.server.serve_forever, daemon=True).start()
-        self.box = Mailbox(f"http://127.0.0.1:{self.server.server_address[1]}")
-        self.desk = Desk(self.box, load_creator(), "adaption" if os.getenv("ADAPTION_API_KEY") else "rules", ":memory:")
+        creator, db = load_creator(), ":memory:"
+        self.real = os.getenv("MAILBOX", "").lower() == "gmail"
+        if self.real:
+            self.box = GmailBox.load(creator["name"])
+            db = ROOT / "var" / f"gmail-{self.box.account}.db"  # remembers what was answered after a restart
+            creator["auto_reply_enabled"] = False  # real replies wait for a person until someone switches this on
+        else:
+            self.server = make_server(0)
+            threading.Thread(target=self.server.serve_forever, daemon=True).start()
+            self.box = Mailbox(f"http://127.0.0.1:{self.server.server_address[1]}")
+        self.desk = Desk(self.box, creator, "adaption" if os.getenv("ADAPTION_API_KEY") else "rules", db)
         self.error = ""
         threading.Thread(target=self.work, daemon=True).start()
 
     def work(self):
         while True:
-            try:
-                self.desk.poll()
-                self.desk.release()
-                self.error = ""
-            except Exception as e:
-                self.error = f"{type(e).__name__}: {e}"
-            time.sleep(0.5)
+            problem = ""
+            for step in (self.desk.poll, self.desk.release):
+                try:
+                    step()
+                except Exception as e:
+                    problem = f"{type(e).__name__}: {e}"
+            self.error = problem
+            time.sleep(5 if self.real else 0.5)
 
     def unread(self):
+        if self.real:
+            return 0  # the list updates when each email is done, without asking Gmail every second
         return sum("UNREAD" in m["labelIds"] for m in list(self.server.store.mail.values()))
 
 
@@ -121,7 +133,7 @@ for k in [k for k in S if k.startswith("edit_") or k == "pick"]:
     S[k] = S[k]  # keeps an unfinished reply while the person looks at another page
 
 
-def intake():
+def samples_form():
     st.header("Send a brand email")
     pick = st.selectbox("Made-up sample", list(samples()), key="pick")
     if st.button("Deliver sample", type="primary", width="stretch"):
@@ -150,6 +162,15 @@ def intake():
                     "pass" if real else "fail",
                 )
                 st.toast("Delivered to the pretend inbox")
+
+
+def intake():
+    if o.real:
+        st.header("Connected Gmail")
+        st.write(o.box.account)
+        st.caption("New mail is checked every 5 seconds. To test, send an email to this address from another account.")
+    else:
+        samples_form()
     st.header("Rules")
     creator["auto_reply_enabled"] = st.toggle("Auto-reply when low risk", creator["auto_reply_enabled"], key="auto")
     creator["large_deal_usd"] = st.number_input(
@@ -168,10 +189,12 @@ def inbox():
     rows, unread = desk.rows(), o.unread()
     if o.error:
         st.error(f"The worker hit a problem and will retry. {o.error}")
+    if desk.unreadable:
+        st.warning(f"{len(desk.unreadable)} email(s) could not be opened. They are still unread in the mailbox.")
     if unread:
         st.info(f"Reading {unread} new email{'s' if unread > 1 else ''}...")
     if not rows and not unread:
-        st.write("The inbox is empty. Deliver a sample from the left.")
+        st.write("No new mail yet." if o.real else "The inbox is empty. Deliver a sample from the left.")
     if rows and S.get("sel") not in {r["id"] for r in rows}:
         S.sel = rows[0]["id"]
         st.rerun()
@@ -311,9 +334,15 @@ def inbox_page():
     with st.sidebar:
         intake()
     st.title("Inbox")
-    st.caption(
-        f"Made-up emails in a pretend Gmail. {'Live Adaption models are on.' if desk.mode == 'adaption' else 'No Adaption key found, so simple offline rules are on.'} Nothing is really sent."
+    ai = (
+        "Live Adaption models are on."
+        if desk.mode == "adaption"
+        else "No Adaption key found, so simple offline rules are on."
     )
+    if o.real:
+        st.caption(f"Real Gmail: {o.box.account}. {ai} Replies are really sent.")
+    else:
+        st.caption(f"Made-up emails in a pretend Gmail. {ai} Nothing is really sent.")
     side, main = st.columns([1, 3])
     with side:
         inbox()
