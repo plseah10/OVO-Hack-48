@@ -236,6 +236,12 @@ def detail(row):
             f"**Risk {r.risk.score}/100:** "
             + (". ".join(r.risk.reasons) + "." if r.risk.reasons else "No warning signs.")
         )
+        if r.risk.commercial_score:
+            st.write(
+                f"**Commercial exposure {r.risk.commercial_score}/100:** "
+                + ". ".join(r.risk.commercial_reasons)
+                + "."
+            )
         if r.route.to == "person":
             st.warning("Needs you because:\n" + "\n".join(f"- {x}" for x in r.route.reasons))
         if r.decision.action not in ("scam", "spam"):
@@ -352,3 +358,4 @@ st.html(
     unsafe_allow_javascript=True,
 )
 PAGES[page][1]()
+

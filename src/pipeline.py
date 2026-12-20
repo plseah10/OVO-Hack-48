@@ -6,7 +6,7 @@ import time
 from datetime import datetime
 from pathlib import Path
 
-from .check import check, weigh
+from .check import check, weigh, commercial_risk
 from .clean import clean
 from .decide import decide, verify
 from .models import ROOT, Email, Extraction, Result, load_creator
@@ -25,6 +25,7 @@ def process(
     facts = verify(e, x)
     d = decide(e, risk, facts, creator)
     risk = weigh(e, risk, facts, d.action)
+    risk.commercial_score, risk.commercial_reasons = commercial_risk(e, facts)
     tri = triage(e, risk, facts, d)
     draft = writer = None
     bad = []
@@ -146,3 +147,4 @@ class Desk:
             self.run("update mail set reply=? where id=? and status='waiting'", (text, id))
         row = self.rows("id=? and status='waiting'", (id,))
         return bool(row and (row[0]["reply"] or "").strip()) and self._send(id, "waiting")
+

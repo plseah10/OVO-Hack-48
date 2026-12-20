@@ -38,6 +38,8 @@ Flag = Literal[
     "asks_for_access_or_money",
     "gambling",
     "unusual_work",
+    "unlimited_revisions",
+    "no_obligation_gift",
 ]
 
 
@@ -62,6 +64,8 @@ class Extraction(BaseModel):
 class Risk(BaseModel):
     score: int
     reasons: list[str]
+    commercial_score: int = 0
+    commercial_reasons: list[str] = Field(default_factory=list)
 
 
 class Facts(BaseModel):
@@ -124,3 +128,5 @@ class Result(BaseModel):
 
 def load_creator(path=ROOT / "data" / "creator.json") -> dict:
     return json.loads(Path(path).read_text(encoding="utf-8"))
+
+

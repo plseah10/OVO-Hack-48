@@ -159,3 +159,25 @@ def weigh(e: Email, r: Risk, f: Facts, action: str) -> Risk:
     return Risk(
         score=max(r.score, min(59, r.score + sum(p for p, _ in hits))), reasons=r.reasons + [t for _, t in hits]
     )
+
+
+def commercial_risk(e: Email, f: Facts) -> tuple[int, list[str]]:
+    """Contractual exposure, separate from sender/fraud risk. Not a scam signal."""
+    text = e.subject + "\n" + e.body
+    hits = []
+    def add(condition, points, reason):
+        if condition:
+            hits.append((points, reason))
+    add("open_ended_usage" in f.flags or bool(re.search(
+        r"\b(?:perpetual|in perpetuity|forever|unlimited usage|all copyright|all rights|buyout|no end date)\b", text, re.I)),
+        25, "Open-ended usage or ownership rights")
+    add("limits_other_work" in f.flags or bool(re.search(
+        r"\b(?:category exclusivity|competitor exclusivity|avoid (?:other|competing)|not work with competitors)\b", text, re.I)),
+        25, "Restrictions on other brand work")
+    add("unlimited_revisions" in f.flags, 25, "Unlimited revisions or reshoots")
+    add("unusual_payment" in f.flags or bool(re.search(
+        r"\b(?:usdt|crypto|store credit|commission only|revenue share|payment in tokens|paid only if|fee back|refund half)\b", text, re.I)),
+        20, "Unusual or conditional compensation")
+    add("unusual_work" in f.flags, 20, "Nonstandard creator work")
+    return min(100, sum(points for points, _ in hits)), [reason for _, reason in hits]
+

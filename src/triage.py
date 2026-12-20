@@ -54,7 +54,7 @@ def deadlines(e: Email, f: Facts):
 
 
 def triage(e: Email, r: Risk, f: Facts, d: Decision) -> Triage:
-    risk = level(r.score)
+    risk = "medium" if 0 < r.commercial_score and r.score < 60 else level(r.score)
     if d.action == "scam":
         return Triage(
             category="scam",
@@ -106,3 +106,4 @@ def triage(e: Email, r: Risk, f: Facts, d: Decision) -> Triage:
         live_by=live_by.isoformat() if live_by else None,
         missing=missing(f) if real and d.action != "decline" else [],
     )
+

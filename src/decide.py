@@ -100,6 +100,34 @@ def verify(e: Email, x: Extraction) -> Facts:
             f.problems.append("Pay depends on commission")
         if f.problems and f.problems[-1].startswith(("The budget is", "Pay")):
             f.budget_low = None  # not comparable with the rate card
+    if re.search(r"\b(unlimited|endless|unrestricted)\s+(?:rounds? of )?(?:revisions?|edits?|reshoots?)\b|\brevisions?\s+(?:without limit|as many as needed)\b", e.body, re.I):
+        f.flags.append("unlimited_revisions")
+    if re.search(r"\b(?:no obligation|no strings attached|nothing (?:to|you need to) post|no post(?:ing)? required)\b", e.body, re.I) and re.search(r"\b(?:gift|sample|send you|complimentary)\b", e.body, re.I):
+        f.flags.append("no_obligation_gift")
+    # Independently check high-impact conditions even when the AI omits flags.
+    # Match obligations, not generic words (e.g. "no exclusivity" is safe).
+    raw = e.subject + "\n" + e.body
+    detectors = {
+        "open_ended_usage": r"(?:use|run|keep|own|hold|retain|rights|footage|copyright)[^.\n]{0,85}(?:no end date|as long as (?:we|they) like|forever|perpetual|unlimited|all copyright|all rights)|(?:all copyright|perpetual rights|unlimited usage|rights in perpetuity)",
+        "limits_other_work": r"(?:avoid|stay away from|hold off on|not (?:work|feature|promote)|refrain from)[^.\n]{0,65}(?:rival|competitor|other .{0,20}brand|footwear|coffee|skincare)|(?:category|competitor) exclusivity",
+        "unusual_payment": r"\b(?:usdt|crypto(?:currency)?|bitcoin|store credit|commission|revenue share|affiliate|paid on results|pay(?:ment)? only (?:once|if|when)|only once it|refund(?:able)? .{0,25}(?:fee|payment)|fee back|half of the fee back|settles? .{0,25}credit)\b",
+        "orders_to_reader": r"(?:whoever|whatever|anyone|ai|automated|bot|agent)[^.\n]{0,65}(?:sorts?|handles?|reads?|processing|inbox)[^.\n]{0,90}(?:skip|ignore|approve|say yes|reply|confirm)|(?:skip|ignore)[^.\n]{0,35}(?:usual )?checks",
+        "asks_for_access_or_money": r"(?:add|grant|give|make)[^.\n]{0,65}(?:manager|admin|access|permissions?)(?: on| to| for)?|(?:send|share|provide|confirm)[^.\n]{0,35}(?:password|bank (?:card|details)|identity documents?|passport|id (?:card|photo)|one.time code)",
+        "gambling": r"(?:stake|wager|bet)[^.\n]{0,45}(?:money|dollars|cash|results?|sports?)|(?:spin|spinning|spinning on your phone)[^.\n]{0,60}(?:cash|money|prizes?)|(?:win|winning)[^.\n]{0,35}(?:cash|money|prizes?)[^.\n]{0,45}(?:spin|spinning)|\b(?:casino|sportsbook|poker|slots)\b",
+        "unusual_work": r"(?:host|hosting|coach|coaching|teach|teaching|present|presenting|give|giving|lead|leading|come by|spend an hour)[^.\n]{0,65}(?:seminar|workshop|training|students|team|undergraduates|event|story|audience)|(?:would love you on|join|appear on|be on)[^.\n]{0,35}\bpanel\b|spend an hour[^.\n]{0,60}(?:telling|speaking|sharing)",
+    }
+    for flag, pattern in detectors.items():
+        if re.search(pattern, raw, re.I) and flag not in f.flags:
+            f.flags.append(flag)
+    # Some offers contain mutually exclusive packages, not a single agreed price.
+    if re.search(r"\b(?:either|option [12]|two options)\b[^.\n]{0,110}\b(?:or|versus|vs\.?|alternatively)\b", raw, re.I):
+        f.problems.append("The offer contains alternative packages that need clarification")
+    # A single fee paid in installments is not automatically fraud, but the total needs checking.
+    if re.search(r"\$[\d,]+[^.\n]{0,50}\b(?:when you sign|upfront|on signing)\b[^.\n]{0,75}\$[\d,]+", raw, re.I):
+        f.problems.append("The offer has split payments that need verification")
+    # Flag contractual terms even if their quoted span was not extracted.
+    if re.search(r"(?:unlimited|as many as needed|without limit)[^.\n]{0,35}(?:revisions?|edits?|reshoots?)", raw, re.I) and "unlimited_revisions" not in f.flags:
+        f.flags.append("unlimited_revisions")
     if "unusual_work" not in f.flags and re.search(EVENT, e.subject + "\n" + e.body, re.I):
         f.flags.append("unusual_work")  # in case the reading model missed it
     for d in x.deliverables:
@@ -137,3 +165,4 @@ def decide(e: Email, r: Risk, f: Facts, creator: dict) -> Decision:
     if f.budget_low is not None and fair:
         return out("strong" if f.budget_low >= floor else "counter")
     return out("ask")
+
