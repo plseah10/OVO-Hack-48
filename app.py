@@ -129,8 +129,8 @@ def highlighted(r: Result):
 
 o, S = office(), st.session_state
 desk, creator = o.desk, o.desk.creator
-for k in [k for k in S if k.startswith("edit_") or k == "pick"]:
-    S[k] = S[k]  # keeps an unfinished reply while the person looks at another page
+for k in [k for k in S if k.startswith("edit_") or k in ("pick", "priority")]:
+    S[k] = S[k]  # keeps an unfinished reply and the filter while the person looks at another page
 
 
 def samples_form():
@@ -195,11 +195,16 @@ def inbox():
         st.info(f"Reading {unread} new email{'s' if unread > 1 else ''}...")
     if not rows and not unread:
         st.write("No new mail yet." if o.real else "The inbox is empty. Deliver a sample from the left.")
-    if rows and S.get("sel") not in {r["id"] for r in rows}:
-        S.sel = rows[0]["id"]
+    read = [(row, Result.model_validate_json(row["result"])) for row in rows]
+    want = S.get("priority") or "All"
+    if want != "All":
+        read = [(row, r) for row, r in read if r.triage.priority == want.lower()]
+        if rows and not read:
+            st.write(f"No {want.lower()} priority emails.")
+    if S.get("sel") not in {row["id"] for row, _ in read} and (read or S.get("sel")):
+        S.sel = read[0][0]["id"] if read else None
         st.rerun()
     # Open work first, most urgent on top. Finished emails sink to the bottom.
-    read = [(row, Result.model_validate_json(row["result"])) for row in rows]
     read.sort(
         key=lambda x: (x[0]["status"] in ("sent", "closed"), ["high", "medium", "low"].index(x[1].triage.priority))
     )
@@ -343,6 +348,8 @@ def inbox_page():
         st.caption(f"Real Gmail: {o.box.account}. {ai} Replies are really sent.")
     else:
         st.caption(f"Made-up emails in a pretend Gmail. {ai} Nothing is really sent.")
+    S.setdefault("priority", "All")
+    st.segmented_control("Priority", ["All", "High", "Medium", "Low"], key="priority")
     side, main = st.columns([1, 3])
     with side:
         inbox()

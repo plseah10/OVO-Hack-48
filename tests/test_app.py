@@ -142,6 +142,37 @@ def test_scam_gets_a_warning_and_urgent_mail_comes_first(app):
     until(app, lambda a: any("Closed" in x for x in labels(a)))
 
 
+def test_priority_filter_shows_only_the_chosen_priority(app):
+    def mail(a):
+        return [x for x in labels(a) if " priority · " in x]
+
+    def choose(value):
+        app.segmented_control(key="priority").set_value(value).run()
+        assert not app.exception, [e.value for e in app.exception]
+
+    for id in ("E003", "E007", "x01"):
+        deliver(app, id)
+    until(app, lambda a: len(mail(a)) == 3)
+    everything, total = mail(app), 0
+    for value in ("High", "Medium", "Low"):
+        choose(value)
+        want = [x for x in everything if f"{value} priority" in x]
+        assert len(mail(app)) == len(want) and all(f"{value} priority" in x for x in mail(app))
+        shown = [s.value for s in app.subheader]
+        if want:
+            assert any(s[:48] in x for s in shown for x in want)  # the open email matches the filter
+        else:
+            assert not shown and any(f"No {value.lower()} priority emails" in m.value for m in app.markdown)
+        total += len(want)
+    assert total == 3
+    choose("High")
+    click(app, "Home")
+    click(app, "Inbox")
+    assert app.segmented_control(key="priority").value == "High"
+    choose(None)  # clicking the chosen one again clears it
+    assert len(mail(app)) == 3
+
+
 def test_analytics_counts_only_what_a_person_approved():
     from ui.analytics import RANGES, collect, new_chart, total_chart
 
