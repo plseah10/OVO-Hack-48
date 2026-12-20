@@ -5,6 +5,7 @@ import logging
 import os
 import re
 from email.utils import parseaddr
+from .check import domain
 
 from .dates import month_only
 from .models import Decision, Email, Facts, Risk, Route
@@ -258,49 +259,43 @@ def overlooked(e: Email, f: Facts, limit) -> list[str]:
 
 
 def route(
-    e: Email, r: Risk, f: Facts, d: Decision, bad: list[str], creator: dict, backup=False, seen_thread=False
+    e: Email, r: Risk, f: Facts, d: Decision, bad: list[str], creator: dict,
+    backup=False, seen_thread=False, tri=None,
 ) -> Route:
-    if d.action in ("scam", "spam"):
+    """Policy routing with independent, non-overridable delivery safeguards.
+
+    Scam/spam: never draft or send. Other: human review. Real deals:
+    low risk -> auto; medium/high priority -> auto; otherwise -> human.
+    A failed verification, unsafe draft or suspected credential request always
+    overrides auto-routing, but never suppresses a human-review draft.
+    """
+    if d.action in ("scam", "spam") or (tri and tri.category in ("scam", "spam")):
         return Route(to="none")
-    why, limit = [], creator["auto_reply_max_risk"]
-    value = max(f.budget_high or 0, (d.fair_usd or 0) if d.action == "counter" else 0)
-    if d.action == "review":
-        why.append("It is unclear whether this is a genuine deal")
-    if "orders_to_reader" in f.flags:
-        why.append("It tries to tell the inbox how to handle it")
-    if "asks_for_access_or_money" in f.flags:
-        why.append("It asks for access, private details or money")
-    if e.address == "missing":
-        why.append("The sender's address does not exist, so a reply would not arrive")
-    if e.address == "unknown":
-        why.append("The sender's address could not be confirmed")
-    if r.commercial_score:
-        why.extend(r.commercial_reasons or ["Commercial terms need review"])
-    if r.score > limit:
-        why.append(f"Risk {r.score} is above the limit of {limit}")
-    if value >= creator["large_deal_usd"]:
-        why.append(f"{usd(value)} is a large deal")
-    if d.action != "decline":
-        if open_ended(f) or "open_ended_usage" in f.flags:
-            why.append("It asks for open-ended usage rights")
-        if wants_exclusive(f) or "limits_other_work" in f.flags:
-            why.append("It asks for exclusivity")
-        if "unusual_payment" in f.flags:
-            why.append("The payment terms are unusual")
-        if "unlimited_revisions" in f.flags:
-            why.append("The offer requests unlimited revisions")
-        if "unusual_work" in f.flags:
-            why.append("It asks for something other than normal content")
-    if d.action != "review":
-        why += overlooked(e, f, creator["large_deal_usd"])
-    why += f.problems + [f"Draft blocked: {x}" for x in bad]
+    why = []
+    if not tri or tri.category != "real_deal":
+        why.append("Not a confirmed brand collaboration")
+    if tri and not (tri.risk == "low" or (tri.risk == "medium" and tri.priority == "high")):
+        why.append(f"{tri.risk.capitalize()} risk with {tri.priority} priority requires approval")
+    if e.auth != "pass" or e.address != "exists":
+        why.append("Sender identity or deliverability is not verified")
+    if e.reply_to and domain(e.reply_to) != domain(e.sender):
+        why.append("Reply-To domain differs from sender")
+    if {"orders_to_reader", "asks_for_access_or_money"} & set(f.flags):
+        why.append("The message contains unsafe instructions or sensitive-data requests")
+    if any("password" in x.lower() or "fee first" in x.lower() or "risky file" in x.lower()
+           or "attached program" in x.lower() for x in r.reasons):
+        why.append("Security warning requires manual verification")
+    if f.problems:
+        why.extend(f.problems)
+    if bad:
+        why.extend("Unsafe draft: " + x for x in bad)
     if backup:
-        why.append("The main AI failed or its draft was blocked, so a backup was used")
+        why.append("An AI fallback was used")
     if seen_thread:
-        why.append("This conversation already had a reply")
+        why.append("This thread has already received a reply")
     if e.bulk:
-        why.append("It looks like an automated or bulk email")
+        why.append("Bulk or automated sender")
     if not creator["auto_reply_enabled"]:
-        why.append("Auto-reply is switched off")
-    return Route(to="person" if why else "auto", reasons=why)
+        why.append("Automatic replies are disabled")
+    return Route(to="person" if why else "auto", reasons=list(dict.fromkeys(why)))
 

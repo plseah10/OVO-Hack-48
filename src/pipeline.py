@@ -9,7 +9,7 @@ from pathlib import Path
 from .check import check, weigh, commercial_risk
 from .clean import clean
 from .decide import decide, verify
-from .models import ROOT, Email, Extraction, Result, load_creator
+from .models import ROOT, Email, Extraction, Result, Decision, load_creator
 from .reply import brief, guard, route, write
 from .sender import check_address
 from .triage import triage
@@ -29,10 +29,13 @@ def process(
     tri = triage(e, risk, facts, d)
     draft = writer = None
     bad = []
-    if d.action in ("strong", "counter", "ask", "decline"):
-        b = brief(e, facts, d, creator, tri.priority == "high")
-        draft, writer = write(b, d, mode)
-        bad = guard(draft, b, d)
+    if d.action not in ("scam", "spam") and tri.category == "real_deal":
+        # Review decisions still need a usable, noncommittal draft.
+        writing_decision = (Decision(action="ask", fair_usd=d.fair_usd, floor_usd=d.floor_usd)
+                            if d.action == "review" else d)
+        b = brief(e, facts, writing_decision, creator, tri.priority == "high")
+        draft, writer = write(b, writing_decision, mode)
+        bad = guard(draft, b, writing_decision)
     backup = "backup" in reader or "backup" in (writer or "")
     return Result(
         email=e,
@@ -44,7 +47,7 @@ def process(
         guard=bad,
         reader=reader,
         writer=writer,
-        route=route(e, risk, facts, d, bad, creator, backup, seen_thread),
+        route=route(e, risk, facts, d, bad, creator, backup, seen_thread, tri),
         seconds=round(time.perf_counter() - t - pacing.waited, 3),
         waited=round(pacing.waited, 3),
     )

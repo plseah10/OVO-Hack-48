@@ -5,6 +5,7 @@ A rushed deadline in a scam is never treated as a business deadline.
 """
 
 from datetime import datetime, timedelta
+import re
 
 from .dates import asked_to_reply, month_only, resolve
 from .models import Decision, Email, Facts, Risk, Triage
@@ -54,7 +55,12 @@ def deadlines(e: Email, f: Facts):
 
 
 def triage(e: Email, r: Risk, f: Facts, d: Decision) -> Triage:
-    risk = "medium" if 0 < r.commercial_score and r.score < 60 else level(r.score)
+    risk = level(r.score)
+    if d.action not in ("scam", "spam"):
+        if r.commercial_score >= 50:
+            risk = "high"
+        elif r.commercial_score >= 20 and risk == "low":
+            risk = "medium"
     if d.action == "scam":
         return Triage(
             category="scam",
@@ -86,6 +92,16 @@ def triage(e: Email, r: Risk, f: Facts, d: Decision) -> Triage:
             if live_by < now
             else f"The content must be live by {live_by:%d %b %Y}"
         )
+    # A specific time-sensitive selection request can be urgent even when the reader
+    # did not extract a date. This affects priority, not fraud risk.
+    urgency = bool(re.search(
+        r"(?:choos(?:ing|e)|select(?:ing)?|finali[sz](?:ing|e)|shortlist|slot|lineup|decision)"
+        r"[^.!?\n]{0,90}(?:today|tonight|tomorrow|within \d+ hours|this evening|by (?:monday|tuesday|wednesday|thursday|friday))"
+        r"|(?:today|tonight|tomorrow|within \d+ hours)[^.!?\n]{0,90}"
+        r"(?:choos(?:ing|e)|select(?:ing)?|finali[sz](?:ing|e)|shortlist|slot|lineup|decision)",
+        e.subject + "\n" + e.body, re.I))
+    if urgency and real and not why and "orders_to_reader" not in f.flags:
+        why.append("The brand is making its creator selection soon")
     if why:
         priority = "high"
     elif real and (f.budget or (f.deliverables and f.deadline)):

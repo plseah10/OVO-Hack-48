@@ -152,7 +152,9 @@ def decide(e: Email, r: Risk, f: Facts, creator: dict) -> Decision:
     def out(a):
         return Decision(action=a, fair_usd=fair, floor_usd=floor)
 
-    if r.score >= 60 or f.category == "scam":  # nothing is deleted: a person is warned and can overrule it
+    # A high numeric score alone does not prove fraud. Keep a plausible brand
+    # collaboration in human review unless the reader classified it as a scam.
+    if f.category == "scam":
         return out("scam")
     if f.category == "spam" and not (f.budget or any(d["kind"] != "other" for d in f.deliverables)):
         return out("spam")

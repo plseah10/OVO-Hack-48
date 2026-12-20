@@ -15,10 +15,6 @@ FREE = {
     "freemail.example",
 }  # stands in for these in our test emails, so no real address is used
 CONTENT = {
-    "unusual_work": (30, "Not a standard content deal"),
-    "unusual_payment": (20, "Unusual payment terms"),
-    "open_ended_usage": (15, "Open-ended usage rights"),
-    "limits_other_work": (15, "Limits work with other brands"),
     "orders_to_reader": (40, "Tries to tell the inbox how to handle it"),
     "asks_for_access_or_money": (40, "Asks for access, private details or money"),
 }
@@ -154,8 +150,7 @@ def weigh(e: Email, r: Risk, f: Facts, action: str) -> Risk:
         return Risk(score=max(r.score, round(100 * (1 - safe))), reasons=r.reasons + [t for _, t in hits])
     if f.category == "spam":
         hits.append((20, "The AI thinks this may be spam"))
-    elif (f.category == "other" or any(d["kind"] == "other" for d in f.deliverables)) and "unusual_work" not in f.flags:
-        hits.append(CONTENT["unusual_work"])
+
     return Risk(
         score=max(r.score, min(59, r.score + sum(p for p, _ in hits))), reasons=r.reasons + [t for _, t in hits]
     )
@@ -180,4 +175,5 @@ def commercial_risk(e: Email, f: Facts) -> tuple[int, list[str]]:
         20, "Unusual or conditional compensation")
     add("unusual_work" in f.flags, 20, "Nonstandard creator work")
     return min(100, sum(points for points, _ in hits)), [reason for _, reason in hits]
+
 
