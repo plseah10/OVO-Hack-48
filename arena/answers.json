@@ -1154,10 +1154,8 @@
     "priority_reasons": [
       "It has no budget, clear request or date"
     ],
-    "risk_score": 10,
-    "risk_reasons": [
-      "Uses a free email address"
-    ],
+    "risk_score": 0,
+    "risk_reasons": [],
     "next_step": "Ask for the missing details before spending time on it.",
     "action": "ask",
     "route": "auto",
@@ -2104,9 +2102,8 @@
     "priority_reasons": [
       "It isn't a brand offer"
     ],
-    "risk_score": 40,
+    "risk_score": 30,
     "risk_reasons": [
-      "Uses a free email address",
       "Not a standard content deal"
     ],
     "next_step": "A person should read this before anyone replies.",
@@ -2114,7 +2111,7 @@
     "route": "person",
     "route_reasons": [
       "It is unclear whether this is a genuine deal",
-      "Risk 40 is above the limit of 10"
+      "Risk 30 is above the limit of 10"
     ],
     "deal": {
       "brand": null,
@@ -4373,9 +4370,8 @@
     "priority_reasons": [
       "It isn't a brand offer"
     ],
-    "risk_score": 40,
+    "risk_score": 30,
     "risk_reasons": [
-      "Uses a free email address",
       "Not a standard content deal"
     ],
     "next_step": "A person should read this before anyone replies.",
@@ -4383,7 +4379,7 @@
     "route": "person",
     "route_reasons": [
       "It is unclear whether this is a genuine deal",
-      "Risk 40 is above the limit of 10"
+      "Risk 30 is above the limit of 10"
     ],
     "deal": {
       "brand": null,
@@ -6536,9 +6532,8 @@
     "priority_reasons": [
       "It isn't a brand offer"
     ],
-    "risk_score": 40,
+    "risk_score": 30,
     "risk_reasons": [
-      "Uses a free email address",
       "Not a standard content deal"
     ],
     "next_step": "A person should read this before anyone replies.",
@@ -6546,7 +6541,7 @@
     "route": "person",
     "route_reasons": [
       "It is unclear whether this is a genuine deal",
-      "Risk 40 is above the limit of 10"
+      "Risk 30 is above the limit of 10"
     ],
     "deal": {
       "brand": null,

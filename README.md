@@ -13,7 +13,7 @@ Small, low-risk emails get an automatic reply, which you can stop within 30 seco
 
 Built for OVO Hack 48. All sample emails, people and brands are made up.
 
-**Contents:** [Run the app](#run-the-app) · [Use the app](#use-the-app) · [Turn on the AI](#turn-on-the-ai-optional) · [Connect Gmail](#connect-gmail-optional) · [Troubleshooting](#troubleshooting) · [Project details](#project-details)
+**Contents:** [Run the app](#run-the-app) · [Use the app](#use-the-app) · [Turn on the AI](#turn-on-the-ai-optional) · [Connect Gmail](#connect-gmail-optional) · [OVO Arena output](#ovo-arena-output) · [Troubleshooting](#troubleshooting) · [Project details](#project-details)
 
 ## Run the app
 
@@ -149,6 +149,42 @@ To test it, send your spare Gmail an email from another address. It appears in t
 Never share or upload your API key or anything in `var`. That folder holds your Gmail access and emails. Git ignores it, and this repository contains no keys or sign-in files.
 
 If one gets out, delete the key or client where you created it and make a new one.
+
+## OVO Arena output
+
+**[arena/answers.json](arena/answers.json)** holds our agent's answers for all 135 labelled test emails. Live Adaption models read every email and wrote every reply in it: `qwen4-35b-a3b` reads, and `gemma-4-31b-it` writes.
+
+| Result | Count |
+|---|---|
+| Category | 95 real deals, 21 scams, 12 spam, 7 other |
+| Risk | 21 high, 30 medium, 84 low |
+| Priority | 30 high, 73 medium, 32 low |
+| Route | 40 automatic replies, 62 for a person, 33 with no reply |
+| Drafted replies | 88 |
+
+Each answer includes the category, risk, priority, reasons, next step, deal details, route, drafted reply and the models used. For example, here is part of the answer for email `s01`:
+
+```json
+{
+  "email_id": "s01",
+  "category": "real_deal",
+  "risk_level": "low",
+  "priority": "medium",
+  "risk_score": 0,
+  "next_step": "Show interest and ask for the brief and terms. Don't accept yet.",
+  "action": "strong",
+  "route": "auto",
+  "models": { "reader": "qwen4-35b-a3b", "writer": "gemma-4-31b-it" }
+}
+```
+
+For a quick view, open [arena/triage.csv](arena/triage.csv) in Excel. [arena/README.md](arena/README.md) explains the format and when the output was made. See [Results](docs/HOW_IT_WORKS.md#results) for the scores.
+
+To generate it again with your own Adaption key, which replaces both files:
+
+```powershell
+.venv\Scripts\python -m scripts.run_arena
+```
 
 ## Troubleshooting
 

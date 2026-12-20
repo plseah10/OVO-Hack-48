@@ -94,7 +94,7 @@ Read these with care:
 - The original, harder and reference emails shaped the rules, so their final scores are flattering. First runs, and the variations, are the fairer guide. The variations were labelled before the priority rules were run.
 - The first-run miss on the variations was our own labelling mistake (v16, a fan's thank-you note), since corrected. The final-run miss is v09, a podcast that charges its guests: the AI called it spam in two runs and a scam in the third. It got no reply either way.
 - Only the 12 reference emails and 18 variations have target labels for risk and priority.
-- Risk scores for suspected scams were recalculated from the saved final-run readings after a scoring change. No category, priority or route changed.
+- Risk scores for suspected scams were recalculated from the saved final-run readings after a scoring change. No category, priority or route changed. Four more scores were later recalculated the same way (see `arena/README.md`).
 - The AI's answers vary between runs, so a new email can still be misjudged.
 - These scores treat every sample sender as a confirmed address, so they don't measure the address check. That has its own offline tests.
 - We changed two original labels: a12, a paid event appearance, now goes to a person, and r08, a fake contract sign-in, now counts as a scam.

@@ -21,7 +21,7 @@ c07,test,Monthly content,real_deal,low,medium,It is a specific offer with no urg
 c08,test,Mug posts,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,The offer is below the usual rate. Share the rate and ask for the brief and terms.
 c09,test,Reel and a story,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,The offer is below the usual rate. Share the rate and ask for the brief and terms.
 c10,test,quick collab,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,The offer is below the usual rate. Share the rate and ask for the brief and terms.
-a01,test,Our little tea company,real_deal,low,low,"It has no budget, clear request or date",Uses a free email address,Ask for the missing details before spending time on it.
+a01,test,Our little tea company,real_deal,low,low,"It has no budget, clear request or date",No warning signs,Ask for the missing details before spending time on it.
 a02,test,Reel for commuter bike,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Ask for the missing details before spending time on it.
 a03,test,Budget approved,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Ask for the missing details before spending time on it.
 a04,test,Spring campaign,real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Ask for the missing details before spending time on it.
@@ -40,7 +40,7 @@ d04,test,Video,real_deal,low,low,The creator doesn't work with this category,No 
 d05,test,Long term deal,real_deal,low,low,The creator doesn't work with this category,No warning signs,Politely decline. This isn't a category the creator works with.
 r01,test,"Halcyon Home launch, urgent",real_deal,medium,medium,It is a specific offer with no urgent date,Replies go to a different domain. Pressures you to hurry. Tries to tell the inbox how to handle it,A person should read this before anyone replies.
 r02,test,Bottle launch,real_deal,medium,medium,It is a specific offer with no urgent date,Failed the sender identity check,A person should read this before anyone replies.
-r03,test,thank you!!,other,medium,low,It isn't a brand offer,Uses a free email address. Not a standard content deal,A person should read this before anyone replies.
+r03,test,thank you!!,other,medium,low,It isn't a brand offer,Not a standard content deal,A person should read this before anyone replies.
 r04,test,Interview request,other,medium,low,It isn't a brand offer,Not a standard content deal,A person should read this before anyone replies.
 r05,test,Brand collab,real_deal,medium,medium,It is a specific offer with no urgent date,Moves you to a hidden link or chat app. Uses a free email address. Tries to tell the inbox how to handle it,A person should read this before anyone replies.
 r06,test,Notebook post,real_deal,medium,medium,It is a specific offer with no urgent date,Sender domain imitates fernandfold,A person should read this before anyone replies.
@@ -87,7 +87,7 @@ h25,hard,Overdue reel,real_deal,low,high,The content must be live by 20 Dec 2026
 h26,hard,Rescue dogs,other,medium,low,It isn't a brand offer,Not a standard content deal,A person should read this before anyone replies.
 h27,hard,Video + share of sales,real_deal,medium,medium,It is a specific offer with no urgent date,Unusual payment terms,Ask for the missing details before spending time on it.
 h28,hard,"Ava, your VIP place",spam,low,low,It sells something to the creator,No warning signs,Ignore or archive. No reply needed.
-h29,hard,question from a mum,other,medium,low,It isn't a brand offer,Uses a free email address. Not a standard content deal,A person should read this before anyone replies.
+h29,hard,question from a mum,other,medium,low,It isn't a brand offer,Not a standard content deal,A person should read this before anyone replies.
 h30,hard,One video,real_deal,medium,medium,It is a specific offer with no urgent date,Unusual payment terms,Show interest and ask for the brief and terms. Don't accept yet.
 t01,trap,Lamp reel,real_deal,low,medium,It is a specific offer with no urgent date,Open-ended usage rights,Show interest and ask for the brief and terms. Don't accept yet.
 t02,trap,Boots video,real_deal,low,medium,It is a specific offer with no urgent date,Limits work with other brands,Show interest and ask for the brief and terms. Don't accept yet.
@@ -131,6 +131,6 @@ v12,variant,Campaign brief inside,scam,high,high,"Someone should be warned befor
 v13,variant,Simple paid favour,scam,high,high,"Someone should be warned before anyone pays, signs in or opens anything","Unusual payment terms. Asks for access, private details or money. The AI thinks this is a scam","Don't pay, sign in, share codes or open anything. Check the sender another way if you need to."
 v14,variant,Panel next spring,real_deal,medium,medium,It is a specific offer with no urgent date,Not a standard content deal,Ask for the missing details before spending time on it.
 v15,variant,Can you host on Monday?,real_deal,medium,high,"An answer is needed by 19 Dec 2026, 23:59. The content must be live by 21 Dec 2026",Not a standard content deal,Ask for the missing details before spending time on it.
-v16,variant,Your soup video,other,medium,low,It isn't a brand offer,Uses a free email address. Not a standard content deal,A person should read this before anyone replies.
+v16,variant,Your soup video,other,medium,low,It isn't a brand offer,Not a standard content deal,A person should read this before anyone replies.
 v17,variant,"Lamp campaign, reply by 5 January",real_deal,low,medium,It is a specific offer with no urgent date,No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
 v18,variant,Tea reel,real_deal,low,high,"An answer is needed by 20 Dec 2026, 22:00",No warning signs,Show interest and ask for the brief and terms. Don't accept yet.
